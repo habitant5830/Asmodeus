@@ -335,6 +335,7 @@ footer {
   header {
     padding: 1rem;
     margin: 1rem 0;
+    gap: 1rem;
   }
 
   .index-logo {
