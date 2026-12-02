@@ -94,18 +94,18 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-
-  position: sticky;
   top: 1rem;
   z-index: 10;
-
-  margin: 1.5rem 0;
+  margin: 1.5rem 0 0;
   padding: 1rem 1.5rem;
-
   background: rgba(18, 18, 18, 0.94);
   border: var(--border);
   border-radius: var(--border-radius);
   backdrop-filter: blur(12px);
+}
+
+.article-header {
+  margin: 0 0 1.5rem;
 }
 
 .index-logo {
