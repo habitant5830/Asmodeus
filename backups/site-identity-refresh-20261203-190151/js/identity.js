@@ -31,7 +31,8 @@
       button.setAttribute("aria-label", `Switch to ${next} theme`);
       button.setAttribute("title", `Switch to ${next} theme`);
       const label = button.querySelector(".asmodeus-theme-label");
-      if (label) label.textContent = selected === "crimson" ? "Crimson" : "Electric";
+      if (label)
+        label.textContent = selected === "crimson" ? "Crimson" : "Electric";
     }
   }
 
@@ -41,7 +42,8 @@
     const button = document.createElement("button");
     button.type = "button";
     button.className = "asmodeus-theme-toggle";
-    button.innerHTML = '<span class="asmodeus-theme-dot" aria-hidden="true"></span><span class="asmodeus-theme-label">Crimson</span>';
+    button.innerHTML =
+      '<span class="asmodeus-theme-dot" aria-hidden="true"></span><span class="asmodeus-theme-label">Crimson</span>';
     button.addEventListener("click", () => {
       applyTheme(root.dataset.theme === "electric" ? "crimson" : "electric");
     });
@@ -54,14 +56,19 @@
     if (nav.querySelector(".asmodeus-explore")) return;
 
     const links = Array.from(nav.querySelectorAll("a"));
-    const explorePattern = /knowledge|research|references|evidence|review|reading paths?|explore/i;
+    const explorePattern =
+      /knowledge|research|references|evidence|review|reading paths?|explore/i;
 
-    const grouped = links.filter(link => {
+    const grouped = links.filter((link) => {
       const label = (link.textContent || "").trim();
       const href = link.getAttribute("href") || "";
       if (!label || !href || href.startsWith("#")) return false;
-      return explorePattern.test(label) ||
-        /\/(knowledge|research|references|evidence|review|reading-paths)(\.html)?(?:$|[?#])/i.test(href);
+      return (
+        explorePattern.test(label) ||
+        /\/(knowledge|research|references|evidence|review|reading-paths)(\.html)?(?:$|[?#])/i.test(
+          href,
+        )
+      );
     });
 
     if (!grouped.length) return;
@@ -75,13 +82,17 @@
     const panel = document.createElement("div");
     panel.className = "asmodeus-explore-panel";
 
-    grouped.forEach(link => {
+    grouped.forEach((link) => {
       const parent = link.parentElement;
       panel.appendChild(link);
 
       // Remove an emptied list item, but preserve any surrounding nav structure.
-      if (parent && parent.tagName === "LI" && parent.children.length === 0 &&
-          !(parent.textContent || "").trim()) {
+      if (
+        parent &&
+        parent.tagName === "LI" &&
+        parent.children.length === 0 &&
+        !(parent.textContent || "").trim()
+      ) {
         parent.remove();
       }
     });
@@ -91,20 +102,22 @@
     // Keep the existing navigation structure and append the Explore menu.
     nav.appendChild(details);
 
-    details.addEventListener("click", event => {
+    details.addEventListener("click", (event) => {
       if (event.target.closest("a")) details.open = false;
     });
   }
 
   function labelWritings() {
-    document.querySelectorAll("header a, .site-header a, nav a").forEach(link => {
-      const href = (link.getAttribute("href") || "").toLowerCase();
-      const label = (link.textContent || "").trim().toLowerCase();
+    document
+      .querySelectorAll("header a, .site-header a, nav a")
+      .forEach((link) => {
+        const href = (link.getAttribute("href") || "").toLowerCase();
+        const label = (link.textContent || "").trim().toLowerCase();
 
-      if (/articles\.html(?:$|[?#])/.test(href) || label === "learn") {
-        link.textContent = "Writings";
-      }
-    });
+        if (/articles\.html(?:$|[?#])/.test(href) || label === "learn") {
+          link.textContent = "Writings";
+        }
+      });
   }
 
   function setupHomepage() {
@@ -132,7 +145,9 @@
   function init() {
     applyTheme(getTheme());
 
-    const nav = document.querySelector("header nav, .site-header nav, .site-nav, nav");
+    const nav = document.querySelector(
+      "header nav, .site-header nav, .site-nav, nav",
+    );
     if (nav) {
       consolidateNavigation(nav);
       labelWritings();
