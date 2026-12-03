@@ -61,8 +61,11 @@ a:focus-visible {
 
 header,
 .site-header {
+  display: flex;
+  flex-direction: column;
   position: relative;
   z-index: 20;
+  margin: 0 0 1rem;
 }
 
 header nav,
@@ -70,60 +73,9 @@ header nav,
   align-items: center;
 }
 
-.asmodeus-explore {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-}
-
-.asmodeus-explore summary {
-  cursor: pointer;
-  list-style: none;
-  user-select: none;
-}
-
-.asmodeus-explore summary::-webkit-details-marker {
-  display: none;
-}
-
-.asmodeus-explore summary::after {
-  content: "⌄";
-  margin-left: 0.45rem;
-  color: var(--identity-muted);
-}
-
-.asmodeus-explore[open] summary::after {
-  content: "⌃";
-}
-
-.asmodeus-explore-panel {
-  position: absolute;
-  top: calc(100% + 0.8rem);
-  left: 0;
-  z-index: 50;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(145px, 1fr));
-  gap: 0.2rem;
-  min-width: 330px;
-  padding: 0.65rem;
-  background: var(--identity-surface);
-  border: 1px solid var(--identity-border);
-  border-radius: 8px;
-  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.45);
-}
-
-.asmodeus-explore-panel a {
-  display: block;
-  padding: 0.65rem 0.75rem;
-  border-radius: 5px;
-  color: var(--identity-text);
-  text-decoration: none;
-  font-size: 0.9rem;
-}
-
-.asmodeus-explore-panel a:hover {
-  color: var(--identity-accent-hover);
-  background: var(--identity-glow);
+.explore-grid {
+  margin: 3rem 0 2rem;
+  padding: 0 1rem 0;
 }
 
 .asmodeus-theme-toggle {

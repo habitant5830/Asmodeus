@@ -6,8 +6,9 @@ const header = `
     </div>
     <nav>
       <a href="/index.html">Home</a>
-      <a href="/knowledge.html">Knowledge</a>
+      <a href="/explore.html">Explore</a>
       <a href="/search.html">Search</a>
+      <a href="/knowledge.html">Knowledge</a>
       <a href="/articles.html">Writings</a>
     </nav>
   </header>
