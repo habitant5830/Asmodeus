@@ -1,0 +1,332 @@
+{
+  "investigations": [
+    {
+      "id": "surveillance",
+      "title": "Surveillance and Data Collection",
+      "question": "How do governments, companies and other institutions collect, analyse and use information about individuals?",
+      "description": "Investigates the technical, economic and legal structures behind modern surveillance, data collection and behavioural monitoring.",
+      "categories": [
+        "Technology",
+        "Institutions",
+        "Privacy"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "ftc-platform-data",
+        "ftc-location-brokers",
+        "ftc-mobilewalla",
+        "gdpr-principles",
+        "location-data-reidentification"
+      ],
+      "interpretations": [
+        "Data collection can create institutional advantages through increased visibility into individual behaviour.",
+        "Surveillance capabilities differ significantly according to legal authority, technical infrastructure and institutional incentives."
+      ],
+      "counterarguments": [
+        "Some forms of data collection serve legitimate purposes such as security, healthcare, fraud prevention and service delivery.",
+        "The existence of surveillance capability does not establish that every collected dataset is used for coercion or manipulation."
+      ],
+      "evidenceGaps": [
+        "Specific institutional practices require independently verifiable documentation.",
+        "Legal permissions and actual operational practices must be examined separately.",
+        "The effectiveness and consequences of different surveillance systems require empirical evaluation."
+      ],
+      "sources": [
+        "ftc-social-media-report",
+        "ftc-gravy-analytics",
+        "ftc-mobilewalla",
+        "gdpr",
+        "ftc-data-collectors"
+      ],
+      "articleUrl": "/research/matrix-surveillance.html"
+    },
+    {
+      "id": "manufacturing-perception",
+      "title": "Manufacturing Perception",
+      "question": "How do media systems, communication networks and institutions influence public understanding?",
+      "description": "Examines framing, agenda-setting, propaganda, information asymmetry and the mechanisms through which narratives gain influence.",
+      "categories": [
+        "Media",
+        "Psychology",
+        "Politics"
+      ],
+      "status": "Initial theoretical and evidence review",
+      "evidence": [
+        "agenda-setting-theory",
+        "framing-theory",
+        "editorial-selection",
+        "influence-versus-control"
+      ],
+      "interpretations": [
+        "The selection, repetition and framing of information can influence which issues receive attention and how they are understood.",
+        "Institutional ownership, incentives and access to communication infrastructure can affect information environments."
+      ],
+      "counterarguments": [
+        "Audiences interpret information differently and are not uniformly passive.",
+        "Competing institutions, independent journalism and open communication networks can challenge dominant narratives."
+      ],
+      "evidenceGaps": [
+        "Specific claims about coordinated influence require evidence of coordination.",
+        "Audience effects should be distinguished from the intentions of communicators.",
+        "Alternative explanations for changes in public opinion must be considered."
+      ],
+      "sources": [
+        "mccombs-shaw-1972",
+        "entman-1993"
+      ],
+      "articleUrl": "/research/matrix-perception.html"
+    },
+    {
+      "id": "attention-economy",
+      "title": "The Attention Economy",
+      "question": "What happens when human attention becomes an economically valuable resource?",
+      "description": "Investigates advertising models, engagement optimisation, persuasive design, recommendation systems and the commercial incentives shaping digital environments.",
+      "categories": [
+        "Economics",
+        "Technology",
+        "Psychology"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "dark-patterns",
+        "commercial-incentives",
+        "social-reward-learning",
+        "recommendation-personalisation",
+        "dsa-recommenders"
+      ],
+      "interpretations": [
+        "Business models based on advertising and engagement can create incentives to maximise time spent interacting with a service.",
+        "Optimising measurable engagement does not necessarily optimise individual wellbeing or information quality."
+      ],
+      "counterarguments": [
+        "Not all digital services depend on advertising or maximise engagement in the same way.",
+        "Users can derive genuine educational, social and creative value from digital platforms."
+      ],
+      "evidenceGaps": [
+        "Platform-specific incentive structures require financial and technical documentation.",
+        "Causal effects on attention and wellbeing require carefully designed research.",
+        "Differences between user populations and platform designs must be accounted for."
+      ],
+      "sources": [
+        "ftc-dark-patterns",
+        "oecd-dark-patterns",
+        "digital-services-act",
+        "social-reward-learning",
+        "dekker-personalisation"
+      ],
+      "articleUrl": "/research/matrix-attention.html"
+    },
+    {
+      "id": "institutional-power",
+      "title": "Institutional Power",
+      "question": "How is power distributed, concentrated, exercised and challenged across institutions?",
+      "description": "Examines political authority, corporate influence, lobbying, ownership, regulatory capture, organisational structures and accountability.",
+      "categories": [
+        "Politics",
+        "Economics",
+        "Sociology"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "lobbying-framework-gaps",
+        "lobbying-legitimate-and-risky",
+        "eu-transparency",
+        "revolving-door",
+        "regulatory-capture",
+        "cultural-capture"
+      ],
+      "interpretations": [
+        "Power can operate through formal authority, control over resources, agenda-setting and unequal access to decision-making.",
+        "Institutional incentives can produce similar outcomes without requiring a single coordinating authority."
+      ],
+      "counterarguments": [
+        "Institutions contain internal disagreements and competing interests.",
+        "Democratic oversight, independent courts, public scrutiny and institutional competition can constrain power."
+      ],
+      "evidenceGaps": [
+        "Influence must be distinguished from control.",
+        "Conflicts of interest require specific documentary evidence.",
+        "Institutional outcomes may have multiple interacting causes."
+      ],
+      "sources": [
+        "oecd-integrity-2026",
+        "oecd-lobbying-2021",
+        "eu-transparency-register",
+        "oecd-conflicts-2026",
+        "dalbo-capture-review",
+        "cultural-capture-review"
+      ],
+      "articleUrl": "/research/matrix-institutions.html"
+    },
+    {
+      "id": "economic-dependency",
+      "title": "Economic Dependency",
+      "question": "How do financial structures, employment relationships and access to essential resources shape individual autonomy?",
+      "description": "Investigates debt, housing, labour markets, essential services, wealth concentration and structural economic constraints.",
+      "categories": [
+        "Economics",
+        "Society",
+        "Public Policy"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "housing-cost-burden",
+        "household-debt",
+        "labour-monopsony",
+        "labour-market-concentration",
+        "financial-insecurity"
+      ],
+      "interpretations": [
+        "Economic insecurity can reduce the practical freedom to refuse unfavourable employment or institutional arrangements.",
+        "Dependency can emerge from structural conditions without requiring deliberate coordination among the institutions involved."
+      ],
+      "counterarguments": [
+        "Economic systems also create opportunities, specialisation, cooperation and material improvements.",
+        "The effects of economic arrangements vary according to policy, bargaining power and available alternatives."
+      ],
+      "evidenceGaps": [
+        "Claims about economic coercion require precise definitions and evidence.",
+        "Individual experiences should not automatically be generalised to entire populations.",
+        "Comparative institutional and historical analysis is needed."
+      ],
+      "sources": [
+        "eurostat-housing-2025",
+        "oecd-housing-2026",
+        "oecd-consumer-finance-2026",
+        "oecd-household-wealth-2021",
+        "oecd-monopsony-2022",
+        "oecd-firm-wage-inequality-2021"
+      ],
+      "articleUrl": "/research/matrix-economic.html"
+    },
+    {
+      "id": "algorithmic-governance",
+      "title": "Algorithmic Governance",
+      "question": "How do automated systems influence access, decisions, opportunities and institutional treatment?",
+      "description": "Examines algorithmic decision-making, automated classification, predictive systems, discrimination, transparency and accountability.",
+      "categories": [
+        "Artificial Intelligence",
+        "Law",
+        "Technology"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "government-ai-adoption",
+        "algorithmic-human-rights",
+        "high-risk-ai-regulation",
+        "human-oversight",
+        "risk-management",
+        "public-sector-accountability"
+      ],
+      "interpretations": [
+        "Automated decision systems can reproduce or amplify patterns embedded in their training data, design choices and deployment environments.",
+        "Delegating decisions to automated systems can make institutional responsibility harder to identify unless accountability is explicitly maintained."
+      ],
+      "counterarguments": [
+        "Well-designed automated systems can improve consistency, efficiency and the detection of certain forms of human error.",
+        "Outcomes depend on the system, task, data, oversight and consequences of deployment."
+      ],
+      "evidenceGaps": [
+        "Claims about algorithmic discrimination require system-specific evidence.",
+        "Model capability should not be confused with actual institutional deployment.",
+        "Independent audits and meaningful access to evaluation data are often limited."
+      ],
+      "sources": [
+        "oecd-governing-ai-2025",
+        "oecd-digital-government-2026",
+        "coe-algorithmic-rights",
+        "eu-ai-act",
+        "nist-ai-rmf"
+      ],
+      "articleUrl": "/research/matrix-algorithmic.html"
+    },
+    {
+      "id": "social-conditioning",
+      "title": "Social Conditioning",
+      "question": "How do social norms, institutions, education and cultural expectations shape beliefs and behaviour?",
+      "description": "Investigates socialisation, conformity, identity formation, authority, education, group dynamics and cultural transmission.",
+      "categories": [
+        "Psychology",
+        "Sociology",
+        "Education"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "social-norms",
+        "descriptive-injunctive",
+        "conformity-review",
+        "asch-replication",
+        "norms-and-social-change",
+        "media-literacy"
+      ],
+      "interpretations": [
+        "Social environments influence which behaviours and beliefs are rewarded, discouraged or treated as normal.",
+        "People can internalise social expectations without conscious agreement or explicit instruction."
+      ],
+      "counterarguments": [
+        "Individuals actively interpret, resist and transform social norms.",
+        "Social influence is neither uniform nor deterministic."
+      ],
+      "evidenceGaps": [
+        "Influence should not be confused with complete behavioural control.",
+        "Cultural and historical differences must be considered.",
+        "Claims about specific conditioning programmes require direct evidence."
+      ],
+      "sources": [
+        "wenzel-woodyatt-2025",
+        "cislaghi-hegarty-2015",
+        "anderson-dunning-2014",
+        "capuano-chekroun-2024",
+        "franzen-mader-2023",
+        "gonzalez-carvacho-tausch-2025",
+        "unesco-mil-2025",
+        "unesco-ai-literacy-2026"
+      ],
+      "articleUrl": "/research/matrix-social.html"
+    },
+    {
+      "id": "autonomy-resistance",
+      "title": "Autonomy and Resistance",
+      "question": "What practical conditions allow individuals and communities to preserve or increase their autonomy?",
+      "description": "Explores privacy, independent knowledge, decentralisation, digital rights, economic alternatives, collective action and institutional accountability.",
+      "categories": [
+        "Philosophy",
+        "Technology",
+        "Society"
+      ],
+      "status": "Initial evidence review",
+      "evidence": [
+        "psychological-autonomy",
+        "privacy-rights",
+        "encryption",
+        "threat-modeling",
+        "collective-governance",
+        "civic-participation"
+      ],
+      "interpretations": [
+        "Access to independent information, meaningful alternatives and decision-making power can strengthen autonomy.",
+        "Decentralised systems may reduce certain dependencies while introducing new coordination and accountability challenges."
+      ],
+      "counterarguments": [
+        "Individual independence is constrained by material, social and institutional realities.",
+        "Decentralisation does not automatically produce fairness, security or democratic accountability."
+      ],
+      "evidenceGaps": [
+        "Proposed alternatives should be assessed against practical outcomes.",
+        "Trade-offs between privacy, security, convenience and collective interests require examination.",
+        "Claims of effectiveness need evidence from real-world implementations."
+      ],
+      "sources": [
+        "ryan-deci-2000",
+        "deci-ryan-2000",
+        "un-privacy-2021",
+        "un-privacy-2022",
+        "un-digital-rights-2023",
+        "eff-ssd",
+        "ostrom-nobel",
+        "oecd-trust-2026"
+      ],
+      "articleUrl": "/research/matrix-autonomy.html"
+    }
+  ]
+}

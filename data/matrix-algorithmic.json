@@ -1,0 +1,215 @@
+{
+  "id": "algorithmic-governance",
+  "title": "Algorithmic Governance",
+  "subtitle": "Automated decisions, algorithmic power, institutional accountability and human oversight",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Algorithms increasingly help institutions classify information, assess risk, rank individuals, allocate resources and make recommendations. Some systems merely assist human decisions; others can determine or substantially influence outcomes. Their use raises questions about transparency, discrimination, accountability, privacy and the distribution of institutional power. This investigation examines those mechanisms without assuming that all automated systems are artificial intelligence or that automation necessarily produces harmful outcomes.",
+  "scope": [
+    "Automated decision-making in public administration.",
+    "Algorithmic classification, ranking and risk assessment.",
+    "AI systems used in employment, education and essential services.",
+    "Algorithmic discrimination and unequal outcomes.",
+    "Transparency, explainability and independent auditing.",
+    "Human oversight and meaningful opportunities to challenge decisions.",
+    "Data collection, surveillance and institutional accountability.",
+    "The distinction between algorithmic assistance and automated authority."
+  ],
+  "findings": [
+    {
+      "id": "government-ai-adoption",
+      "title": "Governments are integrating AI into core public functions",
+      "classification": "Documented international policy research",
+      "sourceIds": ["oecd-governing-ai-2025", "oecd-digital-government-2026"],
+      "finding": "The OECD's 2025 report, Governing with Artificial Intelligence, documents the growing use of AI in government functions. Potential applications include public-service delivery, internal administration, forecasting, decision support and fraud detection. The OECD also identifies challenges involving accountability, data governance, transparency, workforce capabilities and public trust.",
+      "significance": "Automated systems can become part of the infrastructure through which public institutions interpret information and deliver services.",
+      "limitations": "Government AI adoption varies substantially between countries and departments. The presence of an AI system does not establish that it independently makes consequential decisions.",
+      "evidenceType": "International public-sector research"
+    },
+    {
+      "id": "algorithmic-human-rights",
+      "title": "Algorithmic systems can affect fundamental rights",
+      "classification": "Documented human-rights policy framework",
+      "sourceIds": ["coe-algorithmic-rights"],
+      "finding": "The Council of Europe identifies potential effects of algorithmic systems on privacy, equality, freedom of expression, fair trial rights, workers' rights and democratic participation. Its Recommendation CM/Rec(2020)1 addresses the human-rights impacts of algorithmic systems and calls for due diligence, transparency, accountability and effective remedies.",
+      "significance": "The consequences of algorithmic governance extend beyond technical accuracy. A system can function as designed while still producing unfair or rights-incompatible outcomes.",
+      "limitations": "The recommendation establishes a policy framework, not evidence that every algorithmic application violates human rights.",
+      "evidenceType": "International human-rights guidance"
+    },
+    {
+      "id": "high-risk-ai-regulation",
+      "title": "The EU AI Act establishes obligations for specified high-risk AI systems",
+      "classification": "Documented legislation",
+      "sourceIds": ["eu-ai-act"],
+      "finding": "Regulation (EU) 2024/1689 establishes a risk-based legal framework for artificial intelligence. For specified high-risk systems, the framework includes requirements concerning risk management, data governance, technical documentation, record-keeping, transparency, human oversight, accuracy and robustness. Its high-risk categories include certain uses in education, employment, essential services, law enforcement and administration of justice.",
+      "significance": "The legal framework recognises that the consequences of AI depend on the context in which it is deployed, not merely on the technology itself.",
+      "limitations": "Not every AI system is classified as high-risk. Obligations differ by system category, provider or deployer role, intended purpose and applicable legal provisions. Implementation dates and transitional provisions must be checked against the current consolidated legislation.",
+      "evidenceType": "European Union legislation"
+    },
+    {
+      "id": "human-oversight",
+      "title": "Human oversight is a formal requirement for specified high-risk AI systems",
+      "classification": "Documented legal requirement",
+      "sourceIds": ["eu-ai-act", "coe-algorithmic-rights"],
+      "finding": "Article 14 of the EU AI Act requires high-risk AI systems to be designed so that natural persons can effectively oversee their operation. Oversight measures must be proportionate to the system's risks, autonomy and context. Council of Europe guidance also emphasises that public authorities remain accountable for decisions based on algorithmic processes.",
+      "significance": "Assigning a human reviewer is not sufficient by itself. Oversight must be practical: reviewers need relevant information, competence, authority and the ability to intervene.",
+      "limitations": "The legal requirement applies to specified high-risk AI systems, not every automated process. Formal human oversight does not automatically guarantee meaningful intervention.",
+      "evidenceType": "Legislation and human-rights guidance"
+    },
+    {
+      "id": "risk-management",
+      "title": "Technical risk-management frameworks emphasise the entire system lifecycle",
+      "classification": "Documented technical framework",
+      "sourceIds": ["nist-ai-rmf"],
+      "finding": "The US National Institute of Standards and Technology's AI Risk Management Framework organises risk-management activities around four functions: GOVERN, MAP, MEASURE and MANAGE. It emphasises organisational governance, understanding system context, measuring risks and continuously responding to them throughout the AI lifecycle.",
+      "significance": "Algorithmic risks cannot be assessed only at the moment of deployment. Data, users, institutional objectives and operating conditions can change over time.",
+      "limitations": "The NIST framework is a voluntary risk-management resource, not legislation. Adopting a framework does not prove that a system is safe, unbiased or effective.",
+      "evidenceType": "Technical risk-management framework"
+    },
+    {
+      "id": "public-sector-accountability",
+      "title": "Algorithmic accountability remains a challenge in digital government",
+      "classification": "Documented international policy assessment",
+      "sourceIds": ["oecd-digital-government-2026"],
+      "finding": "The OECD's Digital Government Outlook 2026 identifies transparency, algorithmic accountability and impact assessment as comparatively weak areas of digital-government performance across OECD countries. It also highlights the increased accountability challenges created by AI systems that can execute sequences of actions across government tools and workflows.",
+      "significance": "When automated systems are embedded in institutional workflows, responsibility can become difficult to trace unless decisions, system actions and human interventions are documented.",
+      "limitations": "Comparative performance assessments do not establish that all governments have inadequate controls or that a specific automated decision was unlawful.",
+      "evidenceType": "International digital-government research"
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Classification can become a form of institutional power",
+      "text": "A system that assigns categories, risk scores or eligibility assessments can influence how an institution treats an individual. The significance depends on whether the classification is advisory, influential or effectively determinative."
+    },
+    {
+      "title": "Technical opacity can create an accountability gap",
+      "text": "If affected people cannot discover which data, criteria or processes shaped a decision, challenging an error becomes more difficult. Transparency must therefore be meaningful to the people affected, not merely available as technical documentation."
+    },
+    {
+      "title": "Automation can scale existing institutional assumptions",
+      "text": "Automated systems operate within objectives, categories, datasets and decision rules chosen by people and organisations. If those choices encode flawed assumptions, automation can reproduce them consistently and at scale."
+    },
+    {
+      "title": "Human oversight can become procedural rather than substantive",
+      "text": "A nominal human reviewer may simply approve automated recommendations. Effective oversight requires the capacity, time, information and authority to question or reject system outputs."
+    },
+    {
+      "title": "The organisation deploying a system retains responsibility",
+      "text": "Purchasing a system from an external supplier does not remove an institution's responsibility to understand its use, monitor its consequences and provide appropriate routes for challenge and remedy."
+    },
+    {
+      "title": "Automated systems can change the practical meaning of due process",
+      "text": "Where decisions affect access to services, employment, education or legal rights, meaningful review requires more than a generic explanation. People need to understand relevant reasons and have a realistic way to contest errors."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Automation can improve consistency",
+      "text": "Well-designed systems can reduce arbitrary variation, apply documented criteria consistently and identify errors that might otherwise be overlooked in manual processes."
+    },
+    {
+      "title": "Algorithmic tools can improve access and efficiency",
+      "text": "Automation can help institutions process large volumes of applications, identify patterns, reduce administrative delays and make services more accessible when properly designed."
+    },
+    {
+      "title": "Human decisions are not automatically fairer",
+      "text": "People can also make inconsistent, biased, poorly documented or arbitrary decisions. Comparing an algorithm with an ideal human decision-maker is misleading; the relevant comparison is with realistic alternatives."
+    },
+    {
+      "title": "Some systems are low-impact or easily reversible",
+      "text": "Spam filtering, document sorting and routine administrative assistance do not carry the same risks as automated decisions about employment, public benefits or legal status."
+    },
+    {
+      "title": "Technical opacity does not always imply deliberate secrecy",
+      "text": "Complexity can result from statistical methods, proprietary components, system integration and operational constraints. It remains important to demand appropriate explanations and accountability without assuming malicious intent."
+    },
+    {
+      "title": "Risk-based regulation can preserve beneficial applications",
+      "text": "Regulatory frameworks can focus stronger safeguards on systems with greater potential consequences while allowing lower-risk applications to operate with fewer requirements."
+    }
+  ],
+  "openQuestions": [
+    "Which public institutions use automated systems in decisions affecting individual rights?",
+    "Can affected people identify when an algorithm has materially influenced a decision?",
+    "How often do human reviewers override automated recommendations?",
+    "What information is necessary for a meaningful explanation of an automated decision?",
+    "How should historical inequalities in training data be measured and addressed?",
+    "Who is accountable when a public authority relies on a privately developed system?",
+    "How should independent auditors access proprietary systems without exposing sensitive information?",
+    "Can algorithmic impact assessments detect harms before deployment?",
+    "What practical remedies should be available when automated systems produce harmful outcomes?",
+    "How should institutions evaluate whether automation is necessary at all?",
+    "What additional safeguards are needed when AI agents can execute actions rather than merely make recommendations?"
+  ],
+  "sources": [
+    {
+      "id": "oecd-governing-ai-2025",
+      "title": "Governing with Artificial Intelligence: The State of Play and Way Forward in Core Government Functions",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2025,
+      "publication": "OECD Publishing",
+      "type": "International public-sector research",
+      "url": "https://doi.org/10.1787/795de142-en",
+      "contribution": "Examines how governments use AI in core functions, including public services, decision support, forecasting and administration, alongside institutional risks and governance challenges.",
+      "limitations": "Government adoption and institutional readiness vary across countries and sectors."
+    },
+    {
+      "id": "oecd-digital-government-2026",
+      "title": "Digital Government Outlook 2026",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Publishing",
+      "type": "International digital-government assessment",
+      "url": "https://www.oecd.org/en/publications/digital-government-outlook_0496b2bc-en.html",
+      "contribution": "Examines digital-government performance, AI adoption, public trust, transparency, algorithmic accountability and the governance of increasingly autonomous systems.",
+      "limitations": "Comparative findings describe national and institutional patterns, not every individual public-sector system."
+    },
+    {
+      "id": "coe-algorithmic-rights",
+      "title": "Recommendation CM/Rec(2020)1 on the Human Rights Impacts of Algorithmic Systems",
+      "author": "Committee of Ministers of the Council of Europe",
+      "year": 2020,
+      "publication": "Council of Europe",
+      "type": "International human-rights guidance",
+      "url": "https://search.coe.int/cm/Pages/result_details.aspx?ObjectId=09000016809e1154",
+      "contribution": "Sets out human-rights considerations for algorithmic systems, including due diligence, transparency, accountability, impact assessment and remedies.",
+      "limitations": "The recommendation is a policy instrument and does not establish that every algorithmic application causes rights violations."
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 — Artificial Intelligence Act",
+      "author": "European Parliament and Council of the European Union",
+      "year": 2024,
+      "publication": "Official Journal of the European Union",
+      "type": "Legislation",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "contribution": "Establishes a risk-based regulatory framework for AI, including obligations for specified high-risk systems, transparency, human oversight and governance.",
+      "limitations": "The obligations depend on system classification, intended purpose, provider or deployer role and applicable provisions. Check the consolidated legal text for amendments and current application dates."
+    },
+    {
+      "id": "nist-ai-rmf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "author": "National Institute of Standards and Technology",
+      "year": 2023,
+      "publication": "NIST AI 100-1",
+      "type": "Technical risk-management framework",
+      "url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "contribution": "Provides the GOVERN, MAP, MEASURE and MANAGE functions for identifying, assessing and responding to AI risks throughout the system lifecycle.",
+      "limitations": "The framework is voluntary guidance and does not replace applicable legal requirements or independent evaluation."
+    }
+  ],
+  "methodology": [
+    "Distinguish conventional algorithms, automated decision systems and AI systems.",
+    "Identify whether a system recommends, assists, ranks, classifies or independently determines outcomes.",
+    "Examine the institutional purpose, affected population and consequences of deployment.",
+    "Assess training data, input quality, performance and potential unequal impacts.",
+    "Distinguish technical accuracy from fairness, legitimacy and rights compatibility.",
+    "Investigate whether human oversight is meaningful and operationally effective.",
+    "Identify the institution responsible for decisions and available appeal mechanisms.",
+    "Use legislation, official governance frameworks and international policy research.",
+    "Record system limitations, uncertainties and changes after deployment.",
+    "Do not infer malicious intent or deliberate social control merely from algorithmic operation."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

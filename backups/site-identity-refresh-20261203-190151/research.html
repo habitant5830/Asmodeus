@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore research published by Asmodeus.">
+  <title>Research — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css">
+
+  <link rel="stylesheet" href="/styles/identity.css">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+</head>
+<body>
+  <div id="header"></div>
+  <main class="research-catalogue">
+    <header class="research-catalogue-intro">
+      <p class="research-status">INDEPENDENT RESEARCH</p>
+      <h1>Research</h1>
+      <p>Investigations into reality, consciousness, science, philosophy and society.</p>
+    </header>
+    <div class="research-catalogue-controls">
+      <input id="catalogue-search" type="search" placeholder="Search research..." aria-label="Search research">
+      <select id="catalogue-domain" aria-label="Filter by domain">
+        <option value="all">All domains</option>
+      </select>
+    </div>
+    <p id="catalogue-count" aria-live="polite"></p>
+    <section id="research-catalogue-results" aria-live="polite">Loading...</section>
+  </main>
+  <div id="footer"></div>
+  <script src="/js/html.js"></script>
+  <script src="/js/research-catalogue.js"></script>
+
+  <script src="/js/identity.js" defer></script>
+
+  </body>
+</html>

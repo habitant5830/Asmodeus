@@ -1,0 +1,140 @@
+{
+  "id": "manufacturing-perception",
+  "title": "Manufacturing Perception",
+  "subtitle": "Agenda-setting, framing, propaganda and the architecture of public attention",
+  "status": "Initial theoretical and evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Public understanding is influenced not only by the information people receive, but also by which subjects receive attention, how events are described, which perspectives are represented and what information remains absent. This investigation examines established communication theories and the institutional mechanisms that shape information environments. It does not assume that influence requires central coordination or that audiences are passive.",
+  "scope": [
+    "News selection, editorial gatekeeping and agenda-setting.",
+    "Framing, language and the interpretation of events.",
+    "Propaganda, strategic communication and persuasion.",
+    "Media ownership, funding and institutional incentives.",
+    "Platform distribution, recommendation and information visibility.",
+    "Audience interpretation, media literacy and competing narratives."
+  ],
+  "findings": [
+    {
+      "id": "agenda-setting-theory",
+      "title": "Media prominence can influence the perceived importance of issues",
+      "classification": "Documented research",
+      "sourceIds": ["mccombs-shaw-1972"],
+      "finding": "McCombs and Shaw's 1972 study developed the agenda-setting approach to mass communication. It examined the relationship between the issues emphasised in media coverage and the issues considered important by voters during a political campaign.",
+      "significance": "The selection and prominence of information can shape the public agenda without requiring audiences to accept a particular opinion about every issue.",
+      "limitations": "The original study concerns a specific historical and electoral context. Agenda-setting effects vary by issue, audience, media environment and competing information sources. The theory does not establish that media organisations can dictate public beliefs.",
+      "evidenceType": "Peer-reviewed empirical research"
+    },
+    {
+      "id": "framing-theory",
+      "title": "The presentation of information affects how issues are understood",
+      "classification": "Documented theoretical framework",
+      "sourceIds": ["entman-1993"],
+      "finding": "Robert Entman's 1993 article clarifies framing as a communication process involving selection and salience. Frames can define problems, identify causes, make moral evaluations and suggest remedies.",
+      "significance": "Two reports can describe the same event while emphasising different causes, affected groups, responsibilities and possible solutions.",
+      "limitations": "A framing analysis identifies how information is presented. It does not, on its own, establish the communicator's intention, prove deception or demonstrate a particular audience effect.",
+      "evidenceType": "Peer-reviewed theoretical article"
+    },
+    {
+      "id": "editorial-selection",
+      "title": "News visibility depends partly on editorial selection",
+      "classification": "Documented mechanism",
+      "sourceIds": ["mccombs-shaw-1972", "entman-1993"],
+      "finding": "News organisations select, prioritise, position and contextualise information. These decisions influence which events receive visibility and how they are presented.",
+      "significance": "Public information environments are shaped by processes of selection as well as by the factual accuracy of individual statements.",
+      "limitations": "Editorial selection is unavoidable in finite news formats. Selection alone is not proof of censorship, malicious intent or coordinated suppression."
+    },
+    {
+      "id": "influence-versus-control",
+      "title": "Influence is not equivalent to control",
+      "classification": "Analytical distinction",
+      "sourceIds": ["mccombs-shaw-1972", "entman-1993"],
+      "finding": "Agenda-setting and framing research provide ways to examine communication effects and presentation. They do not establish that audiences uniformly accept messages or that media organisations can determine individual beliefs.",
+      "significance": "A rigorous investigation must distinguish the ability to shape visibility and interpretation from the much stronger claim of controlling public thought.",
+      "limitations": "Actual effects must be investigated using audience research, contextual evidence and appropriate causal methods."
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Attention is a scarce resource",
+      "text": "News organisations, political actors, businesses and digital platforms compete for limited public attention. Choices about prominence and distribution can therefore have consequences beyond the accuracy of individual stories."
+    },
+    {
+      "title": "Institutional incentives shape communication",
+      "text": "Commercial pressures, ownership structures, editorial priorities, professional norms, political relationships and audience expectations may influence what information is produced and distributed. Their effects must be investigated rather than assumed."
+    },
+    {
+      "title": "Framing can operate without deliberate deception",
+      "text": "A communicator may produce a selective account because of limited time, professional conventions, available information or an explicit persuasive objective. These explanations are not interchangeable."
+    },
+    {
+      "title": "Digital distribution introduces additional gatekeepers",
+      "text": "Search engines, recommendation systems, social networks and content moderation policies can affect information visibility. Their specific effects require platform-level evidence and should not be inferred from traditional media theory alone."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Audiences are not passive recipients",
+      "text": "People interpret information through prior knowledge, social relationships, personal experience and competing sources. Media effects are not uniform or automatic."
+    },
+    {
+      "title": "Journalistic selection is necessary",
+      "text": "No publication can report every event or include every possible perspective. Selection is a basic requirement of journalism, not inherently evidence of manipulation."
+    },
+    {
+      "title": "Pluralism can challenge dominant narratives",
+      "text": "Independent journalism, public-interest media, competing outlets, academic research and open communication channels can expose errors and challenge powerful institutions."
+    },
+    {
+      "title": "Different explanations can account for similar coverage",
+      "text": "Similar editorial outcomes may result from shared professional norms, common source material, commercial incentives or independent assessments of newsworthiness. Similarity alone does not prove coordination."
+    },
+    {
+      "title": "Media influence varies by context",
+      "text": "Effects depend on the subject, audience, political environment, media diversity, prior beliefs and availability of alternative information."
+    }
+  ],
+  "openQuestions": [
+    "How concentrated is media ownership in particular countries and markets?",
+    "How do ownership, advertising and subscription models influence editorial decisions?",
+    "How can researchers distinguish genuine editorial convergence from coordinated messaging?",
+    "How do recommendation algorithms change the visibility of competing viewpoints?",
+    "Which methods reliably measure framing effects on different audiences?",
+    "How do people identify, challenge and correct misleading information?",
+    "What role do independent and public-service media play in maintaining pluralism?"
+  ],
+  "sources": [
+    {
+      "id": "mccombs-shaw-1972",
+      "title": "The Agenda-Setting Function of Mass Media",
+      "author": "Maxwell E. McCombs and Donald L. Shaw",
+      "year": 1972,
+      "publication": "Public Opinion Quarterly, 36(2), 176–187",
+      "type": "Peer-reviewed empirical research",
+      "url": "https://doi.org/10.1086/267990",
+      "contribution": "Foundational research examining the relationship between media issue prominence and public perceptions of issue importance.",
+      "limitations": "A historical study in a specific political context; findings should not be generalised without considering later research and different media environments."
+    },
+    {
+      "id": "entman-1993",
+      "title": "Framing: Toward Clarification of a Fractured Paradigm",
+      "author": "Robert M. Entman",
+      "year": 1993,
+      "publication": "Journal of Communication, 43(4), 51–58",
+      "type": "Peer-reviewed theoretical article",
+      "url": "https://doi.org/10.1111/j.1460-2466.1993.tb01304.x",
+      "contribution": "Provides an influential conceptual account of framing, selection and salience in communication.",
+      "limitations": "A conceptual framework does not independently establish the intentions of communicators or the causal effects of a particular message."
+    }
+  ],
+  "methodology": [
+    "Separate empirical audience research from conceptual communication theory.",
+    "Identify the original material, publication date and institutional context.",
+    "Distinguish selection, omission, framing, persuasion and deliberate deception.",
+    "Examine the communicator's incentives without assuming those incentives determine every decision.",
+    "Look for alternative coverage and competing interpretations.",
+    "Require direct evidence before alleging coordination, censorship or propaganda campaigns.",
+    "Evaluate audience effects separately from the content and intention of a message.",
+    "Document uncertainty and distinguish causal evidence from correlation."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

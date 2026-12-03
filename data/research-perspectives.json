@@ -1,0 +1,160 @@
+{
+  "consciousness": [
+    {
+      "id": "physicalism",
+      "name": "Physicalism",
+      "category": "Philosophical position",
+      "summary": "Consciousness is fundamentally physical. Mental states and subjective experience depend on, or are identical with, physical processes.",
+      "centralQuestion": "Can subjective experience be fully explained in terms of physical reality?",
+      "assumptions": [
+        "The physical world is fundamental or sufficient to account for everything that exists.",
+        "Conscious experience depends on the physical organisation and activity of the brain.",
+        "A complete account of consciousness should ultimately be compatible with the natural sciences."
+      ],
+      "arguments": [
+        {
+          "title": "Dependence on the brain",
+          "detail": "Changes to brain activity through injury, anaesthesia, medication and neurological conditions can profoundly alter conscious experience. This supports a close dependence between consciousness and physical processes."
+        },
+        {
+          "title": "Scientific continuity",
+          "detail": "Physical explanations have successfully accounted for many phenomena once attributed to non-physical causes. Physicalists argue that consciousness should remain open to the same kind of investigation."
+        }
+      ],
+      "objections": [
+        {
+          "title": "The explanatory gap",
+          "detail": "Explaining neural mechanisms and behavioural functions may still leave unanswered why those processes are accompanied by subjective experience."
+        },
+        {
+          "title": "The knowledge argument",
+          "detail": "The thought experiment of a scientist who knows every physical fact about colour vision but has never experienced colour raises questions about whether physical knowledge captures everything there is to know."
+        }
+      ],
+      "openQuestions": [
+        "Can subjective experience be derived from physical descriptions?",
+        "Does explaining the functions of consciousness also explain its subjective character?",
+        "Are current physical theories of the brain conceptually sufficient?"
+      ],
+      "evidence": "Neuroscience strongly supports dependence between ordinary human consciousness and brain activity. Whether this establishes physicalism as a complete metaphysical explanation remains disputed.",
+      "sources": ["sep-consciousness", "sep-neuroscience", "seth-bayne-2022"]
+    },
+    {
+      "id": "dualism",
+      "name": "Dualism",
+      "category": "Philosophical position",
+      "summary": "Mind and matter are fundamentally distinct in some important respect. Conscious experience may not be reducible to physical processes.",
+      "centralQuestion": "Can subjective experience be understood as something fundamentally different from physical matter?",
+      "assumptions": [
+        "Mental properties or substance may be fundamentally distinct from physical properties or substance.",
+        "A purely physical description may not capture the complete nature of experience.",
+        "The relationship between mind and body requires a distinct philosophical explanation."
+      ],
+      "arguments": [
+        {
+          "title": "The apparent distinctness of experience",
+          "detail": "Subjective experience has a first-person character. Some dualists argue that descriptions of physical structures and processes do not capture what it is like to undergo an experience."
+        },
+        {
+          "title": "Conceivability arguments",
+          "detail": "Some philosophical arguments suggest that if consciousness can be coherently conceived apart from physical processes, its nature may not be identical to those processes."
+        }
+      ],
+      "objections": [
+        {
+          "title": "The interaction problem",
+          "detail": "If mind and matter are fundamentally different, explaining how they causally interact presents a significant challenge."
+        },
+        {
+          "title": "Dependence on the brain",
+          "detail": "The strong relationship between brain activity and mental life creates difficulties for versions of dualism that treat the mind as independent of the brain."
+        }
+      ],
+      "openQuestions": [
+        "How could a non-physical mind interact with a physical brain?",
+        "What would distinguish mental causation from ordinary physical causation?",
+        "Can dualism produce testable predictions?"
+      ],
+      "evidence": "The philosophical arguments concern the interpretation of subjective experience. They do not establish the existence of a non-physical substance through empirical evidence.",
+      "sources": ["sep-consciousness", "sep-neuroscience"]
+    },
+    {
+      "id": "panpsychism",
+      "name": "Panpsychism",
+      "category": "Philosophical position",
+      "summary": "Consciousness, or some fundamental experiential property, is a basic and widespread feature of reality rather than something that appears only in complex brains.",
+      "centralQuestion": "Could experience be a fundamental feature of the natural world?",
+      "assumptions": [
+        "Experience may be fundamental rather than derived entirely from non-experiential matter.",
+        "Consciousness in complex organisms may depend on more basic properties of nature.",
+        "The apparent emergence of experience from wholly non-experiential matter requires explanation."
+      ],
+      "arguments": [
+        {
+          "title": "The combination problem",
+          "detail": "Some panpsychists argue that treating experience as fundamental may avoid the difficulty of explaining how experience emerges from entirely non-experiential components. However, combining basic experiences into unified subjects remains a major challenge."
+        },
+        {
+          "title": "Continuity with nature",
+          "detail": "The position attempts to place consciousness within the basic structure of reality instead of treating its appearance in complex organisms as an entirely unexplained development."
+        }
+      ],
+      "objections": [
+        {
+          "title": "The combination problem",
+          "detail": "It remains unclear how simple or basic experiential properties could combine to produce the unified, complex consciousness associated with human beings."
+        },
+        {
+          "title": "Lack of empirical discrimination",
+          "detail": "It is difficult to identify observations that would distinguish panpsychism from competing metaphysical explanations."
+        }
+      ],
+      "openQuestions": [
+        "What exactly would count as experience at a fundamental level?",
+        "How could basic experiential properties combine?",
+        "Can panpsychism generate distinctive empirical predictions?"
+      ],
+      "evidence": "Panpsychism is a philosophical proposal, not an established empirical finding. Its appeal and difficulties concern metaphysical explanation.",
+      "sources": ["sep-consciousness"]
+    },
+    {
+      "id": "idealism",
+      "name": "Idealism",
+      "category": "Philosophical position",
+      "summary": "Mind or experience is fundamental to reality. The physical world is understood as dependent on, constituted by, or inseparable from mind in some way.",
+      "centralQuestion": "Is mind fundamental, with the physical world depending on it?",
+      "assumptions": [
+        "Mind or experience has a fundamental role in the nature of reality.",
+        "The physical world may not exist independently of all experience or mind.",
+        "Ordinary physical descriptions may not provide the ultimate metaphysical foundation."
+      ],
+      "arguments": [
+        {
+          "title": "The primacy of experience",
+          "detail": "Everything encountered, including scientific observations, is known through experience. Some idealists argue that experience is therefore a more defensible starting point for metaphysics than an independently existing material world."
+        },
+        {
+          "title": "The problem of external reality",
+          "detail": "Idealist approaches examine whether the existence and nature of the external world can be established independently of the conditions through which it is experienced."
+        }
+      ],
+      "objections": [
+        {
+          "title": "The independence of the world",
+          "detail": "The apparent stability of the world and the agreement between independent observers create a challenge for explanations that make reality dependent on individual minds."
+        },
+        {
+          "title": "Scientific explanation",
+          "detail": "Idealism must account for why physical models produce reliable predictions and why the world behaves consistently even when no particular observer is attending to it."
+        }
+      ],
+      "openQuestions": [
+        "What does it mean for the physical world to depend on mind?",
+        "How can idealism explain a stable shared world?",
+        "Can idealism provide an explanatory advantage over physicalism?"
+      ],
+      "evidence": "Idealism is a family of metaphysical positions. It is not established by the fact that observations are mediated by perception.",
+      "sources": ["sep-consciousness"]
+    }
+  ]
+}

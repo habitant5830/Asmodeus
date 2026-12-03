@@ -1,0 +1,248 @@
+{
+  "id": "social-conditioning",
+  "title": "Social Conditioning",
+  "subtitle": "Social norms, conformity, cultural expectations and the formation of collective beliefs",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "People do not develop their beliefs and behaviours in isolation. They learn from families, schools, peers, institutions, media and wider cultural environments. These influences help societies transmit knowledge, coordinate behaviour and maintain shared expectations. They can also reinforce prejudice, discourage dissent and make existing arrangements appear natural or inevitable. This investigation examines the mechanisms of socialisation and social influence while distinguishing ordinary cultural learning from coercion, manipulation and deliberate social engineering.",
+  "scope": [
+    "Socialisation and the transmission of cultural expectations.",
+    "Descriptive and injunctive social norms.",
+    "Conformity, compliance and group influence.",
+    "Peer pressure, belonging and social exclusion.",
+    "Education, institutions and cultural reproduction.",
+    "Media narratives and the construction of social expectations.",
+    "Norm formation, resistance and social change.",
+    "Critical thinking, media literacy and individual autonomy."
+  ],
+  "findings": [
+    {
+      "id": "social-norms",
+      "title": "Social norms influence behaviour through shared expectations",
+      "classification": "Documented peer-reviewed research",
+      "sourceIds": ["wenzel-woodyatt-2025", "cislaghi-hegarty-2015"],
+      "finding": "A 2025 review in the Annual Review of Psychology examines how socially shared expectations influence behaviour through internalisation and formal or informal enforcement. It also identifies potential negative effects, including threats to autonomy, moral values, intrinsic motivation and trust.",
+      "significance": "Social expectations can shape behaviour without requiring explicit commands. People may follow norms because they have internalised them or because they anticipate social consequences for violating them.",
+      "limitations": "Normative influence varies by context, group, identity and individual circumstances. The existence of a norm does not establish that everyone accepts or follows it.",
+      "evidenceType": "Peer-reviewed literature review"
+    },
+    {
+      "id": "descriptive-injunctive",
+      "title": "What people commonly do differs from what people believe they should do",
+      "classification": "Documented social-psychological framework",
+      "sourceIds": ["cislaghi-hegarty-2015", "anderson-dunning-2014"],
+      "finding": "Social psychology distinguishes descriptive norms, which concern what people commonly do, from injunctive norms, which concern what people are expected or approved to do. These forms of expectation can influence behaviour through different mechanisms.",
+      "significance": "A behaviour may be common without being socially approved. Conversely, people may publicly endorse a standard that they do not consistently follow.",
+      "limitations": "Norms can be difficult to measure. Perceived expectations, observed behaviour and private moral beliefs are not necessarily the same."
+    },
+    {
+      "id": "conformity-review",
+      "title": "Conformity remains a significant subject of contemporary research",
+      "classification": "Documented systematic review",
+      "sourceIds": ["capuano-chekroun-2024"],
+      "finding": "A 2024 systematic review examined 48 studies of conformity published since 2004. It found continuing evidence of conformity across different contexts while emphasising the importance of situational factors, cultural differences, research methods and the need for further interdisciplinary investigation.",
+      "significance": "Conformity is not merely a historical laboratory phenomenon. It remains relevant to understanding behaviour in contemporary social and digital environments.",
+      "limitations": "The review identifies substantial variation in research methods and contextual factors. Its findings do not support a universal estimate of how conformist people are."
+    },
+    {
+      "id": "asch-replication",
+      "title": "Experimental research demonstrates measurable effects of group pressure",
+      "classification": "Documented experimental research",
+      "sourceIds": ["franzen-mader-2023"],
+      "finding": "A 2023 replication and extension of the Asch conformity experiment involved 210 participants. The researchers reported a 33% error rate in the standard line-judgment condition and a 25% error rate when decisions were financially incentivised. Their experiment also examined conformity in relation to political statements.",
+      "significance": "The study demonstrates that group influence can affect judgments even in situations where an objectively correct answer is available.",
+      "limitations": "The experiment used specific tasks and controlled conditions. Its results should not be treated as a direct measure of conformity in everyday society or as proof that people routinely abandon their beliefs."
+    },
+    {
+      "id": "norms-and-social-change",
+      "title": "Social norms can reinforce existing arrangements or contribute to social change",
+      "classification": "Documented peer-reviewed research",
+      "sourceIds": ["gonzalez-carvacho-tausch-2025", "wenzel-woodyatt-2025"],
+      "finding": "A 2025 review in Nature Reviews Psychology examines psychological processes underlying normative transformation and social change. It identifies tensions between social norms as important conditions through which existing expectations can be challenged and transformed.",
+      "significance": "Social conditioning is not a one-way process. Individuals and groups can question established expectations, create alternative norms and contribute to cultural change.",
+      "limitations": "The review describes psychological processes rather than predicting the outcome or speed of any particular social movement."
+    },
+    {
+      "id": "media-literacy",
+      "title": "Media literacy is recognised as an important capacity for informed participation",
+      "classification": "Documented international educational policy",
+      "sourceIds": ["unesco-mil-2025", "unesco-ai-literacy-2026"],
+      "finding": "UNESCO's 2025 media and information literacy brief identifies gaps in national policy and education. Its 2026 educational resource addresses the influence of AI on information, knowledge, behaviour and society, with emphasis on critical thinking and informed decisions.",
+      "significance": "The ability to evaluate information, recognise persuasive techniques and question sources can help individuals participate more independently in public and digital life.",
+      "limitations": "Educational frameworks and policy recommendations do not establish that media literacy alone prevents misinformation, manipulation or conformity."
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Socialisation makes culture possible",
+      "text": "People learn languages, customs, practical knowledge and expectations through interaction with others. This transmission allows societies to maintain shared practices across generations."
+    },
+    {
+      "title": "Repeated expectations can become internalised",
+      "text": "A rule initially followed to avoid criticism may eventually be accepted as personally correct. This transition can make social expectations durable even when external enforcement is limited."
+    },
+    {
+      "title": "Belonging can influence the expression of beliefs",
+      "text": "People may adapt what they say or do to preserve relationships, group membership or social standing. Public agreement does not necessarily reveal private conviction."
+    },
+    {
+      "title": "Institutions help reproduce social expectations",
+      "text": "Schools, workplaces, legal systems, religious organisations and media environments transmit standards of acceptable behaviour. Their influence varies according to institutional purpose, authority and the surrounding culture."
+    },
+    {
+      "title": "Normalisation can obscure the historical origins of social arrangements",
+      "text": "Practices established through historical circumstances can eventually appear natural or inevitable. Historical analysis can reveal that some arrangements are contingent, contested and open to change."
+    },
+    {
+      "title": "Information environments influence perceived consensus",
+      "text": "Repeated exposure, selective visibility and group communication can shape perceptions of what other people believe. Perceived consensus can differ from actual population-wide opinion."
+    },
+    {
+      "title": "Dissent can be a mechanism of social change",
+      "text": "Individuals and minority groups can challenge prevailing expectations. Alternative practices and arguments can become more widely accepted as social conditions and group relationships change."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Social norms enable cooperation",
+      "text": "Shared expectations help people coordinate activities, establish trust, communicate and resolve uncertainty. Without some common standards, collective life would become substantially more difficult."
+    },
+    {
+      "title": "Conformity is not necessarily irrational",
+      "text": "People can reasonably learn from others when they lack information or expertise. Following established practices can be an efficient response to uncertainty rather than evidence of manipulation."
+    },
+    {
+      "title": "Culture is not passively imposed",
+      "text": "People interpret, adapt, negotiate and reject cultural expectations. Socialisation involves interaction between individuals and their environments rather than simple one-directional programming."
+    },
+    {
+      "title": "Shared beliefs can emerge without central coordination",
+      "text": "Similar beliefs and practices can develop independently through common experiences, practical needs, communication and cultural exchange. Similarity alone does not demonstrate a coordinated effort to control behaviour."
+    },
+    {
+      "title": "Institutions can challenge harmful norms",
+      "text": "Education, journalism, scientific inquiry, legal reform and public debate can expose discrimination and support alternative social arrangements."
+    },
+    {
+      "title": "Individuals differ in their responses to social pressure",
+      "text": "Personality, identity, knowledge, circumstances, group relationships and cultural context all affect whether someone accepts, modifies or resists a social expectation."
+    }
+  ],
+  "openQuestions": [
+    "How do social expectations become internalised during childhood and adulthood?",
+    "When does social conformity support cooperation and when does it undermine independent judgment?",
+    "How accurately do people perceive the beliefs and behaviour of their communities?",
+    "How do schools transmit cultural knowledge and institutional expectations?",
+    "How do advertising and entertainment influence perceptions of normality and success?",
+    "How do online communities create, reinforce or challenge social norms?",
+    "What conditions allow minority viewpoints to influence wider cultural change?",
+    "How can researchers distinguish genuine public consensus from perceived consensus?",
+    "What is the relationship between social exclusion and the suppression of dissent?",
+    "How do education and media literacy affect resistance to misleading narratives?",
+    "Which social expectations are beneficial, harmful or contested, and who gets to define them?",
+    "How can individuals preserve autonomy while remaining part of cooperative communities?"
+  ],
+  "sources": [
+    {
+      "id": "wenzel-woodyatt-2025",
+      "title": "The Power and Pitfalls of Social Norms",
+      "author": "Michael Wenzel and Lydia Woodyatt",
+      "year": 2025,
+      "publication": "Annual Review of Psychology, 76, 583–606",
+      "type": "Peer-reviewed literature review",
+      "url": "https://doi.org/10.1146/annurev-psych-020124-120310",
+      "contribution": "Reviews how social norms influence behaviour through internalisation and enforcement, while examining threats to autonomy, motivation and trust.",
+      "limitations": "The review covers multiple mechanisms and contexts. Its conclusions do not imply uniform effects across populations."
+    },
+    {
+      "id": "cislaghi-hegarty-2015",
+      "title": "Social norms and social influence",
+      "author": "Stefano Cislaghi and Peter Hegarty",
+      "year": 2015,
+      "publication": "Current Opinion in Behavioral Sciences, 3, 147–151",
+      "type": "Peer-reviewed research review",
+      "url": "https://doi.org/10.1016/j.cobeha.2015.04.006",
+      "contribution": "Examines how social norms shape behaviour, group identity, prejudice, energy use and responses to social expectations.",
+      "limitations": "The article reviews selected research domains rather than providing a complete account of all social influence."
+    },
+    {
+      "id": "anderson-dunning-2014",
+      "title": "Behavioral Norms: Variants and Their Identification",
+      "author": "Joanna E. Anderson and David Dunning",
+      "year": 2014,
+      "publication": "Social and Personality Psychology Compass, 8(12), 721–738",
+      "type": "Peer-reviewed conceptual review",
+      "url": "https://doi.org/10.1111/spc3.12146",
+      "contribution": "Distinguishes descriptive, injunctive, social and moral norms and discusses methods for identifying their influence.",
+      "limitations": "The paper provides a conceptual framework; applying it to a particular population requires appropriate empirical measurement."
+    },
+    {
+      "id": "capuano-chekroun-2024",
+      "title": "A Systematic Review of Research on Conformity",
+      "author": "Carla Capuano and Peggy Chekroun",
+      "year": 2024,
+      "publication": "International Review of Social Psychology, 37(1), 13",
+      "type": "Peer-reviewed systematic review",
+      "url": "https://doi.org/10.5334/irsp.874",
+      "contribution": "Systematically reviews 48 studies published since 2004, examining conformity, methodological approaches and contextual factors.",
+      "limitations": "The review identifies variation in research designs and calls for further interdisciplinary and intercultural work."
+    },
+    {
+      "id": "franzen-mader-2023",
+      "title": "The Power of Social Influence: A Replication and Extension of the Asch Experiment",
+      "author": "Axel Franzen and Sebastian Mader",
+      "year": 2023,
+      "publication": "PLOS ONE, 18(11), e0294325",
+      "type": "Peer-reviewed experimental research",
+      "url": "https://doi.org/10.1371/journal.pone.0294325",
+      "contribution": "Replicates a classic conformity experiment with 210 participants and examines the effects of incentives and political statements.",
+      "limitations": "The experimental setting and tasks do not represent the full complexity of everyday social influence."
+    },
+    {
+      "id": "gonzalez-carvacho-tausch-2025",
+      "title": "Psychological Processes Underlying Normative Transformation and Social Change",
+      "author": "Roberto González, Héctor Carvacho and Nicole Tausch",
+      "year": 2025,
+      "publication": "Nature Reviews Psychology, 4, 404–416",
+      "type": "Peer-reviewed research review",
+      "url": "https://doi.org/10.1038/s44159-025-00448-8",
+      "contribution": "Examines psychological processes through which social norms change and how tensions between norms can contribute to broader social transformation.",
+      "limitations": "The review explains general mechanisms and does not establish the outcome of any specific political or cultural movement."
+    },
+    {
+      "id": "unesco-mil-2025",
+      "title": "Media and Information Literacy for All: Closing the Gaps",
+      "author": "UNESCO",
+      "year": 2025,
+      "publication": "UNESCO Issue Brief",
+      "type": "International educational policy research",
+      "url": "https://www.unesco.org/en/articles/new-unesco-issue-brief-reveals-global-gaps-media-and-information-literacy-policies-and-education",
+      "contribution": "Examines gaps in media and information literacy policy and education and identifies the importance of critical evaluation of information.",
+      "limitations": "Policy recommendations do not demonstrate that media literacy interventions automatically produce critical thinking or resistance to misinformation."
+    },
+    {
+      "id": "unesco-ai-literacy-2026",
+      "title": "AI Answers. You Decide: Teaching Media and Information Literacy in AI-Mediated Information Environments",
+      "author": "UNESCO",
+      "year": 2026,
+      "publication": "UNESCO educational resource",
+      "type": "International educational framework",
+      "url": "https://www.unesco.org/en/articles/ai-answers-you-decide-unesco-launches-new-media-and-information-literacy-curriculum",
+      "contribution": "Addresses how AI influences information, knowledge, human behaviour and society, with an emphasis on critical thinking and informed decisions.",
+      "limitations": "An educational framework is not itself evidence that its recommended practices have achieved measurable outcomes."
+    }
+  ],
+  "methodology": [
+    "Distinguish socialisation, social influence, conformity, compliance and coercion.",
+    "Separate descriptive norms from injunctive norms and private moral beliefs.",
+    "Use peer-reviewed social-psychological research and systematic reviews.",
+    "Consider historical, cultural and institutional contexts.",
+    "Distinguish experimental findings from claims about everyday population behaviour.",
+    "Investigate both the benefits and potential harms of shared expectations.",
+    "Avoid treating cultural similarity as proof of deliberate coordination.",
+    "Examine how individuals and groups resist or transform established norms.",
+    "Distinguish media influence from direct control over beliefs.",
+    "Record methodological limitations and uncertainty."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

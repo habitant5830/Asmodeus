@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bibliography and source records for Asmodeus research.">
+  <title>References — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css">
+
+  <link rel="stylesheet" href="/styles/identity.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="references-page">
+    <header class="references-intro">
+      <p class="research-status">RESEARCH INFRASTRUCTURE</p>
+      <h1>References</h1>
+      <p>
+        A central bibliography of the publications, research and
+        academic resources used throughout Asmodeus.
+      </p>
+    </header>
+
+    <section class="references-method">
+      <h2>Source transparency</h2>
+      <p>
+        A reference establishes where information comes from, not
+        automatically whether a particular interpretation is correct.
+        Publication type, contribution and limitations should be
+        considered when evaluating each source.
+      </p>
+    </section>
+
+    <div class="references-controls">
+      <input
+        id="references-search"
+        type="search"
+        placeholder="Search authors, titles or publications..."
+        aria-label="Search references"
+      >
+      <select id="references-type" aria-label="Filter by source type">
+        <option value="all">All source types</option>
+      </select>
+    </div>
+
+    <p id="references-count" aria-live="polite">Loading references...</p>
+    <section id="references-list" aria-live="polite"></section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="/js/html.js"></script>
+  <script src="/js/citations.js"></script>
+
+  <script src="/js/identity.js" defer></script>
+</body>
+</html>

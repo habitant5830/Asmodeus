@@ -1,0 +1,216 @@
+{
+  "id": "economic-dependency",
+  "title": "Economic Dependency",
+  "subtitle": "Debt, employment, housing, essential services and the limits of economic choice",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Economic autonomy depends partly on the alternatives available to individuals. A person who can change employers, relocate, obtain affordable housing, access essential services and withstand temporary income loss has different bargaining power from someone whose circumstances make those choices prohibitively expensive. This investigation examines how debt, housing costs, employment structures and market concentration can create economic vulnerability. It distinguishes ordinary interdependence from arrangements that produce unequal bargaining power or restrict meaningful alternatives.",
+  "scope": [
+    "Household debt, credit and financial vulnerability.",
+    "Housing affordability and the cost of relocation.",
+    "Employment dependence and employer bargaining power.",
+    "Labour-market concentration and monopsony.",
+    "Access to essential goods and services.",
+    "Market concentration and the availability of alternatives.",
+    "Economic insecurity, bargaining power and individual autonomy.",
+    "Public policy, social protection and mechanisms that reduce dependency."
+  ],
+  "findings": [
+    {
+      "id": "housing-cost-burden",
+      "title": "Housing costs can significantly constrain household choices",
+      "classification": "Documented statistical evidence",
+      "sourceIds": ["eurostat-housing-2025", "oecd-housing-2026"],
+      "finding": "Eurostat reports that 8.2% of the EU population lived in households spending more than 40% of disposable income on housing in 2024. The rate was substantially higher among people at risk of poverty. The OECD's 2026 housing policy brief identifies supply-demand imbalances, construction costs, financing costs, land-use restrictions and limited public investment among the factors contributing to affordability pressures.",
+      "significance": "High housing costs can reduce the income available for other needs, limit savings and make it harder to move for employment or improved living conditions.",
+      "limitations": "Housing affordability varies substantially between countries, regions and household types. A cost-overburden threshold is an indicator, not a complete measure of housing quality or individual financial circumstances.",
+      "evidenceType": "Official statistics and international policy research"
+    },
+    {
+      "id": "household-debt",
+      "title": "Debt can increase vulnerability to income and cost-of-living shocks",
+      "classification": "Documented financial research",
+      "sourceIds": ["oecd-consumer-finance-2026", "oecd-household-wealth-2021"],
+      "finding": "The OECD's 2026 Consumer Finance Risk Monitor identifies high household debt as a significant financial-consumer risk. Its research also highlights the pressure created by essential expenses, particularly housing, food and energy. Earlier OECD analysis found that lower-income indebted households can be particularly exposed when consumer debt is used to cover everyday expenses or repay existing obligations.",
+      "significance": "Debt obligations reduce the flexibility of household budgets. When income falls or essential costs rise, highly indebted households may have fewer options to change jobs, relocate or absorb unexpected expenses.",
+      "limitations": "Debt is not inherently harmful. Mortgages, education loans and other forms of credit can finance valuable opportunities. Risk depends on income, interest rates, repayment terms, assets and the ability to withstand shocks.",
+      "evidenceType": "International financial policy research"
+    },
+    {
+      "id": "labour-monopsony",
+      "title": "Employers can possess bargaining power beyond what a simple competitive-market model predicts",
+      "classification": "Documented labour-economic research",
+      "sourceIds": ["oecd-monopsony-2022"],
+      "finding": "The OECD's Employment Outlook 2022 examines monopsony: situations in which employers have some power to set wages and working conditions because workers have limited outside options. Its analysis finds that labour-market concentration is present across multiple OECD economies and that more concentrated labour markets are associated with lower wages in the countries examined.",
+      "significance": "A worker's bargaining power depends not only on skills and productivity but also on the availability of alternative employers, mobility, working conditions and the cost of changing jobs.",
+      "limitations": "Labour-market concentration is not the only source of employer power. Estimates differ across countries and methods, and concentration alone does not establish the degree of wage-setting power in every local market.",
+      "evidenceType": "Comparative labour-market research"
+    },
+    {
+      "id": "labour-market-concentration",
+      "title": "A limited number of employers can reduce workers' outside options",
+      "classification": "Documented empirical analysis",
+      "sourceIds": ["oecd-monopsony-2022", "oecd-firm-wage-inequality-2021"],
+      "finding": "OECD research identifies labour-market concentration as one potential source of employer monopsony power. Its 2022 analysis estimates that 16% of business-sector workers across 15 OECD countries were employed in at least moderately concentrated labour markets, using the study's selected market definitions. The research also reports associations between greater concentration and lower wages in several European countries.",
+      "significance": "When workers have few realistic alternative employers, the threat of leaving may become less credible. This can affect their ability to negotiate compensation and working conditions.",
+      "limitations": "Market definitions, geographic mobility, occupation, remote work and workplace preferences all affect the number of realistic alternatives. Concentration measures do not capture every dimension of bargaining power.",
+      "evidenceType": "Comparative empirical research"
+    },
+    {
+      "id": "financial-insecurity",
+      "title": "Limited financial reserves can make households more vulnerable to economic shocks",
+      "classification": "Documented international policy research",
+      "sourceIds": ["oecd-household-wealth-2021", "oecd-consumer-finance-2026"],
+      "finding": "OECD research on household wealth and financial insecurity identifies the particular vulnerability of lower-income households with high debt burdens and limited financial buffers. A sudden fall in income or rise in essential expenses can have consequences that are more severe when households have little capacity to absorb the shock.",
+      "significance": "Savings, insurance, income support and accessible public services can increase the practical ability to refuse unfavourable arrangements or recover from financial disruption.",
+      "limitations": "Financial resilience is influenced by household composition, public benefits, assets, local costs and access to credit. Aggregate findings cannot describe every household's circumstances.",
+      "evidenceType": "International household-finance research"
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Dependency becomes consequential when alternatives disappear",
+      "text": "Economic dependence is not necessarily a problem. It becomes more consequential when an individual cannot realistically change employer, housing provider, lender or service provider without incurring severe financial or personal costs."
+    },
+    {
+      "title": "Exit costs are a form of bargaining-power constraint",
+      "text": "Moving, retraining, changing jobs, refinancing debt or replacing an essential service can involve substantial costs. High exit costs can make an otherwise available alternative impractical."
+    },
+    {
+      "title": "Debt can transfer future flexibility to present obligations",
+      "text": "Borrowing allows people to obtain resources today in exchange for future repayments. When repayment commitments become excessive relative to income, they can constrain future decisions and increase exposure to shocks."
+    },
+    {
+      "title": "Economic power can be local and sector-specific",
+      "text": "A national market may appear competitive while a particular town, occupation or region offers very few realistic alternatives. Understanding dependency therefore requires examining the market actually available to the affected person."
+    },
+    {
+      "title": "Essential services create distinctive vulnerabilities",
+      "text": "Housing, energy, transport, healthcare and communications are not always easily replaceable. Where alternatives are limited or switching is costly, service providers may occupy positions of considerable practical importance."
+    },
+    {
+      "title": "Financial resilience expands practical autonomy",
+      "text": "Savings, social protection, affordable housing and access to alternative employment can make it easier to reject unfavourable conditions. Autonomy is therefore shaped partly by material resources, not only by formal legal freedom."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Economic interdependence is a normal feature of society",
+      "text": "People depend on employers, customers, suppliers, public infrastructure and one another. Interdependence supports specialisation, cooperation and the provision of services that individuals could not efficiently produce alone."
+    },
+    {
+      "title": "Credit can expand opportunity",
+      "text": "Responsible borrowing can make home ownership, education, business formation and other investments possible. The existence of debt does not itself demonstrate coercion or exploitation."
+    },
+    {
+      "title": "Employment provides income and mutual benefits",
+      "text": "An employment relationship is not inherently exploitative. It can provide stable income, training, social connection, legal protections and opportunities for advancement."
+    },
+    {
+      "title": "Markets can create alternatives and reduce dependency",
+      "text": "Competition, innovation, mobility and new business formation can expand consumer and worker choices. The availability of digital services and remote work can also create alternatives in some sectors."
+    },
+    {
+      "title": "Public institutions can reduce economic vulnerability",
+      "text": "Social insurance, public housing, healthcare provision, consumer protections, unemployment support and competition policy can reduce the consequences of unequal bargaining power."
+    },
+    {
+      "title": "Not every difficult choice reflects structural exploitation",
+      "text": "Economic outcomes can also reflect scarcity, geography, demographic change, individual preferences, technological constraints and trade-offs between competing policy objectives."
+    }
+  ],
+  "openQuestions": [
+    "How do housing costs affect workers' ability to change jobs or relocate?",
+    "Which household debt structures create the greatest vulnerability to income shocks?",
+    "How does local employer concentration affect wages and working conditions?",
+    "How do non-compete clauses and other employment restrictions affect workers' alternatives?",
+    "Which essential services have the highest switching costs?",
+    "How does access to savings and social protection affect the ability to refuse unfavourable work?",
+    "Can competition policy meaningfully improve workers' bargaining power?",
+    "How do public housing and social services affect economic autonomy?",
+    "How should economic dependency be measured without treating all interdependence as exploitation?",
+    "Which institutional arrangements provide the strongest protection against economic coercion?"
+  ],
+  "sources": [
+    {
+      "id": "eurostat-housing-2025",
+      "title": "Housing in Europe — 2025 Edition",
+      "author": "Eurostat",
+      "year": 2025,
+      "publication": "European Commission statistical publication",
+      "type": "Official statistical research",
+      "jurisdiction": "European Union",
+      "url": "https://ec.europa.eu/eurostat/web/interactive-publications/housing-2025",
+      "contribution": "Provides comparable European statistics on housing affordability, housing-cost overburden and differences between population groups and regions.",
+      "limitations": "EU averages conceal substantial differences between Member States and local housing markets."
+    },
+    {
+      "id": "oecd-housing-2026",
+      "title": "Tackling the Affordability Gap Through Increased Supply of Affordable and Social Housing",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Publishing",
+      "type": "International housing policy research",
+      "url": "https://doi.org/10.1787/60b5a398-en",
+      "contribution": "Examines housing supply, demand, construction costs, financing, land-use policy and social housing in relation to affordability.",
+      "limitations": "Policy recommendations and aggregate findings need to be interpreted in the context of individual national and regional housing systems."
+    },
+    {
+      "id": "oecd-consumer-finance-2026",
+      "title": "Consumer Finance Risk Monitor 2026",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Publishing",
+      "type": "International financial policy research",
+      "url": "https://www.oecd.org/en/publications/consumer-finance-risk-monitor-2026_61f7dbe0-en.html",
+      "contribution": "Examines risks facing financial consumers, including high household debt, essential expenses and financial vulnerability.",
+      "limitations": "Risk assessments vary across jurisdictions and do not predict the circumstances of every household."
+    },
+    {
+      "id": "oecd-household-wealth-2021",
+      "title": "Inequalities in Household Wealth and Financial Insecurity of Households",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2021,
+      "publication": "OECD Working Papers on Finance, Insurance and Private Pensions",
+      "type": "International household-finance research",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/07/inequalities-in-household-wealth-and-financial-insecurity-of-households_f2d465bb/b60226a0-en.pdf",
+      "contribution": "Examines wealth inequality, household indebtedness, financial insecurity and the exposure of lower-income households to economic shocks.",
+      "limitations": "The analysis uses cross-country data and historical observations; conditions can change across countries and over time."
+    },
+    {
+      "id": "oecd-monopsony-2022",
+      "title": "OECD Employment Outlook 2022 — Monopsony and Concentration in the Labour Market",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2022,
+      "publication": "OECD Employment Outlook 2022",
+      "type": "Comparative labour-economic research",
+      "url": "https://www.oecd.org/en/publications/oecd-employment-outlook-2022_1bb305a6-en/full-report/component-7.html",
+      "contribution": "Examines employer wage-setting power, labour-market concentration, worker mobility and the relationship between concentration and job quality.",
+      "limitations": "Market definitions and estimates vary. Concentration is one indicator of employer power, not a complete measure of all bargaining conditions."
+    },
+    {
+      "id": "oecd-firm-wage-inequality-2021",
+      "title": "The Role of Firms in Wage Inequality: Policy Lessons from a Large Scale Cross-Country Study",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2021,
+      "publication": "OECD Publishing",
+      "type": "Comparative labour-market research",
+      "url": "https://doi.org/10.1787/7d9b2208-en",
+      "contribution": "Examines labour-market concentration and its relationship with wages and inequality using linked employer-employee data from multiple OECD countries.",
+      "limitations": "The results cover selected countries and periods. Findings should not be assumed to apply identically to every occupation or labour market."
+    }
+  ],
+  "methodology": [
+    "Distinguish economic interdependence from exploitative dependency.",
+    "Use official statistics, international policy research and comparative labour-economic evidence.",
+    "Measure realistic alternatives rather than relying only on the formal existence of alternatives.",
+    "Distinguish household debt from over-indebtedness and financial vulnerability.",
+    "Examine local and occupational labour markets rather than assuming national averages describe individual circumstances.",
+    "Separate market concentration from demonstrated market power.",
+    "Consider the role of public services, social protection and consumer safeguards.",
+    "Identify both structural constraints and individual differences.",
+    "Avoid inferring deliberate coercion from economic hardship alone.",
+    "Record geographical scope, time period, indicators and methodological limitations."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

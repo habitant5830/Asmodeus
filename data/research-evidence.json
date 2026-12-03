@@ -1,0 +1,116 @@
+{
+  "consciousness": [
+    {
+      "claimId": "brain-consciousness",
+      "sourceId": "seth-bayne-2022",
+      "relationship": "empirical-context",
+      "role": "Scientific synthesis",
+      "explanation": "Reviews the relationship between conscious experience and neural processes, including the different explanatory approaches used to investigate consciousness.",
+      "limitation": "A review of neural theories does not establish a complete explanation of subjective experience."
+    },
+    {
+      "claimId": "brain-consciousness",
+      "sourceId": "sep-neuroscience",
+      "relationship": "empirical-context",
+      "role": "Research overview",
+      "explanation": "Examines the neuroscience of consciousness, including neural correlates and the methods used to study conscious states.",
+      "limitation": "Identifying neural correlates does not by itself establish causation or explain subjective experience."
+    },
+    {
+      "claimId": "brain-consciousness",
+      "sourceId": "storm-2024",
+      "relationship": "theoretical-context",
+      "role": "Comparative research perspective",
+      "explanation": "Examines neural theories across multiple levels of organisation and discusses their explanatory scope.",
+      "limitation": "An integrative theoretical perspective is not equivalent to experimental confirmation of every proposed mechanism."
+    },
+    {
+      "claimId": "unconscious-processing",
+      "sourceId": "dehaene-changeux-2011",
+      "relationship": "empirical-context",
+      "role": "Experimental and theoretical review",
+      "explanation": "Discusses experimental and theoretical approaches to conscious processing, including distinctions between conscious and non-conscious information processing.",
+      "limitation": "The boundaries between conscious and non-conscious processing depend partly on experimental definitions and measurement methods."
+    },
+    {
+      "claimId": "unconscious-processing",
+      "sourceId": "sep-neuroscience",
+      "relationship": "empirical-context",
+      "role": "Research overview",
+      "explanation": "Provides context for research on neural processing associated with conscious and non-conscious states.",
+      "limitation": "Different experimental paradigms may operationalise awareness differently."
+    },
+    {
+      "claimId": "global-workspace",
+      "sourceId": "dehaene-changeux-2011",
+      "relationship": "theoretical-context",
+      "role": "Theory and experimental review",
+      "explanation": "Provides theoretical and experimental background for global neuronal workspace approaches to conscious processing.",
+      "limitation": "Evidence consistent with workspace mechanisms does not establish that the theory completely explains phenomenal consciousness."
+    },
+    {
+      "claimId": "global-workspace",
+      "sourceId": "seth-bayne-2022",
+      "relationship": "comparative-context",
+      "role": "Theory comparison",
+      "explanation": "Places global workspace theory within the broader landscape of scientific theories of consciousness.",
+      "limitation": "Comparative discussion of a theory is not independent confirmation of its central claims."
+    },
+    {
+      "claimId": "global-workspace",
+      "sourceId": "storm-2024",
+      "relationship": "comparative-context",
+      "role": "Cross-theory analysis",
+      "explanation": "Provides a multiscale perspective for examining neural theories and their explanatory commitments.",
+      "limitation": "Theoretical integration does not resolve disagreements about which neural mechanisms are necessary or sufficient."
+    },
+    {
+      "claimId": "integrated-information",
+      "sourceId": "seth-bayne-2022",
+      "relationship": "theoretical-context",
+      "role": "Theory comparison",
+      "explanation": "Discusses integrated information theory within the wider scientific debate about consciousness.",
+      "limitation": "Discussing a theory does not establish that its proposed measures correspond to subjective experience."
+    },
+    {
+      "claimId": "integrated-information",
+      "sourceId": "storm-2024",
+      "relationship": "comparative-context",
+      "role": "Comparative research perspective",
+      "explanation": "Provides a framework for comparing neural theories and their explanatory scope.",
+      "limitation": "A comparative analysis should not be interpreted as experimental confirmation of integrated information theory."
+    },
+    {
+      "claimId": "hard-problem",
+      "sourceId": "sep-consciousness",
+      "relationship": "philosophical-context",
+      "role": "Philosophical reference",
+      "explanation": "Examines the philosophical problem of explaining subjective experience and the relationship between consciousness and physical processes.",
+      "limitation": "Philosophical analysis clarifies arguments and conceptual difficulties but does not experimentally settle the problem."
+    },
+    {
+      "claimId": "hard-problem",
+      "sourceId": "sep-neuroscience",
+      "relationship": "conceptual-context",
+      "role": "Scientific and philosophical overview",
+      "explanation": "Provides context for the distinction between explaining neural mechanisms and explaining subjective experience.",
+      "limitation": "The explanatory gap remains a subject of philosophical disagreement."
+    },
+    {
+      "claimId": "machine-consciousness",
+      "sourceId": "seth-bayne-2022",
+      "relationship": "indirect-context",
+      "role": "Theoretical background",
+      "explanation": "Provides background on scientific theories and the explanatory requirements relevant to discussions of consciousness in artificial systems.",
+      "limitation": "A review of biological consciousness theories does not establish whether any existing artificial system is conscious."
+    },
+    {
+      "claimId": "machine-consciousness",
+      "sourceId": "sep-consciousness",
+      "relationship": "philosophical-context",
+      "role": "Conceptual background",
+      "explanation": "Provides philosophical context for questions about subjective experience, physicalism and the conditions under which consciousness might arise.",
+      "limitation": "Conceptual arguments do not demonstrate the presence or absence of subjective experience in a particular machine."
+    }
+  ]
+}

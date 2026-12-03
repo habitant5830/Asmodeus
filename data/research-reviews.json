@@ -1,0 +1,63 @@
+{
+  "consciousness": {
+    "articleId": "consciousness",
+    "reviewStatus": "Developing",
+    "reviewType": "Internal editorial assessment",
+    "externalPeerReview": false,
+    "lastReviewed": null,
+    "reviewers": [],
+    "scope": "An initial assessment of the research article's structure, evidence handling, conceptual distinctions and transparency.",
+    "assessments": [
+      {
+        "criterion": "Source quality",
+        "status": "Partially assessed",
+        "assessment": "The article references peer-reviewed scientific publications and established academic reference works.",
+        "limitations": "The presence of credible references does not establish that every individual claim is adequately supported. Each citation requires examination in context."
+      },
+      {
+        "criterion": "Evidence traceability",
+        "status": "Partially assessed",
+        "assessment": "Claims, references and evidence relationships are represented in structured data.",
+        "limitations": "The evidence mappings require further verification against the original publications."
+      },
+      {
+        "criterion": "Methodological transparency",
+        "status": "Developing",
+        "assessment": "The article distinguishes empirical findings, theoretical interpretations and philosophical questions.",
+        "limitations": "A more detailed account of search methodology, inclusion criteria and literature coverage is needed."
+      },
+      {
+        "criterion": "Alternative explanations",
+        "status": "Developing",
+        "assessment": "Multiple theories and philosophical positions are presented.",
+        "limitations": "The relative explanatory strengths and weaknesses of competing approaches require more systematic comparison."
+      },
+      {
+        "criterion": "Uncertainty and limitations",
+        "status": "Partially assessed",
+        "assessment": "The article identifies open questions and limitations in current explanations of consciousness.",
+        "limitations": "Uncertainty should be stated at the level of individual claims rather than only in general discussions."
+      },
+      {
+        "criterion": "Reproducibility",
+        "status": "Not applicable to this article format",
+        "assessment": "This is a research synthesis rather than an original experimental study.",
+        "limitations": "The literature selection and synthesis process should nevertheless be documented sufficiently for readers to understand how conclusions were reached."
+      }
+    ],
+    "reviewHistory": [
+      {
+        "date": "2026-12-03",
+        "type": "Initial editorial framework",
+        "outcome": "Assessment structure established; substantive review remains pending."
+      }
+    ],
+    "corrections": [],
+    "limitations": [
+      "This record is not an independent peer review.",
+      "The assessments are provisional and should not be interpreted as certification of scientific accuracy.",
+      "No external reviewers are currently recorded.",
+      "The article's source mappings and interpretations require continued examination."
+    ]
+  }
+}

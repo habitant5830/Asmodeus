@@ -1,0 +1,252 @@
+{
+  "id": "autonomy-resistance",
+  "title": "Autonomy and Resistance",
+  "subtitle": "Personal agency, digital rights, independent knowledge and collective self-determination",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Autonomy is the capacity to make meaningful decisions and act according to considered values, rather than merely responding to external pressure. It depends on more than individual willpower: access to information, material resources, privacy, education, legal protections and meaningful participation all affect the choices people can realistically make. Resistance can take many forms, from questioning assumptions and protecting personal information to building independent institutions and pursuing collective reform. This investigation examines the practical foundations and limits of autonomy without treating isolation, opposition or distrust as inherently virtuous.",
+  "scope": [
+    "Personal autonomy, agency and self-determination.",
+    "Psychological conditions that support independent motivation.",
+    "Privacy, encryption and freedom of expression.",
+    "Access to knowledge, education and information diversity.",
+    "Economic and technological dependencies that constrain choice.",
+    "Institutional accountability and meaningful civic participation.",
+    "Collective action and community self-governance.",
+    "Practical limitations of individual resistance.",
+    "The difference between constructive scepticism and indiscriminate distrust.",
+    "Rights, safeguards and remedies in digital environments."
+  ],
+  "findings": [
+    {
+      "id": "psychological-autonomy",
+      "title": "Autonomy is a central component of human motivation",
+      "classification": "Documented peer-reviewed research",
+      "sourceIds": ["ryan-deci-2000", "deci-ryan-2000"],
+      "finding": "Self-determination theory identifies autonomy, competence and relatedness as basic psychological needs. Research reviewed by Ryan and Deci connects social environments that support these needs with intrinsic motivation, self-regulation and well-being. Environments that frustrate these needs can undermine motivation and development.",
+      "significance": "Meaningful autonomy is not simply the absence of rules. It also involves having the capacity, understanding and opportunity to make choices that one can endorse.",
+      "limitations": "Self-determination theory is a psychological framework, not a complete political or economic theory. Its concepts should not be used to diagnose individuals or institutions without appropriate evidence."
+    },
+    {
+      "id": "privacy-rights",
+      "title": "Privacy supports the exercise of other fundamental rights",
+      "classification": "Documented international human-rights framework",
+      "sourceIds": ["un-privacy-2021", "un-privacy-2022"],
+      "finding": "United Nations resolutions on privacy in the digital age recognise that arbitrary or unlawful surveillance can interfere with privacy, freedom of expression, opinion, peaceful assembly and association. They emphasise legality, necessity, proportionality, safeguards and effective oversight.",
+      "significance": "Privacy is not merely a preference for secrecy. It can provide the conditions in which people communicate, explore ideas, organise and participate without arbitrary interference.",
+      "limitations": "International resolutions articulate standards and obligations but do not by themselves demonstrate that every country implements them effectively. Legal protections and remedies vary by jurisdiction."
+    },
+    {
+      "id": "encryption",
+      "title": "Encryption and anonymity can protect legitimate civic activity",
+      "classification": "Documented international policy position",
+      "sourceIds": ["un-digital-rights-2023", "eff-ssd"],
+      "finding": "United Nations human-rights resolutions recognise encryption and anonymity as important tools for protecting privacy, expression and confidential communications. The Electronic Frontier Foundation's Surveillance Self-Defense guidance explains how security practices should be selected according to an individual's threat model.",
+      "significance": "Security practices can reduce unnecessary exposure and help protect journalists, researchers, activists and ordinary users. Effective security starts with understanding what needs protection and from whom.",
+      "limitations": "No single tool provides complete security. Device compromise, metadata, insecure backups, coercion, implementation flaws and legal constraints can all affect protection."
+    },
+    {
+      "id": "threat-modeling",
+      "title": "Security is more effective when based on a realistic threat model",
+      "classification": "Documented digital-security guidance",
+      "sourceIds": ["eff-ssd"],
+      "finding": "The EFF recommends thinking systematically about the information being protected, potential adversaries, likely threats and available resources. It explicitly cautions against assuming that any particular tool guarantees privacy or security against every possible threat.",
+      "significance": "A realistic security strategy prioritises the risks that matter instead of accumulating tools without understanding their limitations.",
+      "limitations": "Threat models change as technologies, personal circumstances and adversary capabilities change. Security guidance also requires periodic review."
+    },
+    {
+      "id": "collective-governance",
+      "title": "Communities can govern shared resources through collective institutions",
+      "classification": "Documented political-economic research",
+      "sourceIds": ["ostrom-nobel"],
+      "finding": "Elinor Ostrom's research challenged the assumption that shared resources must always be controlled by central authorities or privatised to avoid overuse. Her work identified institutional design principles associated with durable community governance, including participation in rule-making, monitoring, graduated sanctions and accessible conflict resolution.",
+      "significance": "Collective autonomy can be supported by transparent rules and accountable institutions. Self-governance is a practical institutional possibility, not merely an abstract ideal.",
+      "limitations": "Ostrom's research concerns common-pool resources and does not establish that every institution or community can be governed successfully using identical arrangements."
+    },
+    {
+      "id": "civic-participation",
+      "title": "Voting alone does not guarantee a meaningful sense of political influence",
+      "classification": "Documented international survey research",
+      "sourceIds": ["oecd-trust-2026"],
+      "finding": "The OECD's 2026 survey on trust in public institutions reports that voting remains a common political activity, while perceived political voice remains low. Across participating OECD countries, approximately three in ten respondents were confident that the political system allowed people like them to have a say in government decisions.",
+      "significance": "Institutional legitimacy depends partly on whether people believe they can influence decisions and receive meaningful responses from public authorities.",
+      "limitations": "Survey results describe reported perceptions across participating countries. They do not establish that every government is unresponsive or that all forms of political participation are ineffective."
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Autonomy requires real alternatives",
+      "text": "A choice is less meaningful when every available option depends on the same provider, institution or infrastructure. Competition, interoperability, portability and access to alternatives can reduce dependency and improve practical freedom."
+    },
+    {
+      "title": "Independent knowledge is an important form of resilience",
+      "text": "Access to primary sources, diverse perspectives, open educational resources and reproducible research makes it easier to evaluate claims independently. Independence does not mean rejecting expertise; it means being able to examine how knowledge is produced and supported."
+    },
+    {
+      "title": "Privacy creates room for intellectual exploration",
+      "text": "People may need private spaces to investigate controversial subjects, develop ideas, communicate with others and revise their beliefs. Proportionate privacy protections can support these activities without preventing legitimate accountability."
+    },
+    {
+      "title": "Collective action can address problems individuals cannot solve alone",
+      "text": "A person cannot independently change every market structure, legal framework or institutional incentive. Cooperative organisations, public-interest research, civil society and democratic participation can address structural constraints."
+    },
+    {
+      "title": "Resistance is strongest when it is informed and constructive",
+      "text": "Questioning authority is useful when accompanied by evidence, alternative explanations and willingness to revise conclusions. Reflexively rejecting every institution or consensus can make people more vulnerable to misinformation and manipulation."
+    },
+    {
+      "title": "Decentralisation redistributes power but does not eliminate it",
+      "text": "Open protocols, distributed infrastructure and community governance can reduce certain dependencies. However, maintainers, funders, infrastructure providers and informal social hierarchies can still accumulate influence."
+    },
+    {
+      "title": "Autonomy is both individual and institutional",
+      "text": "Individual decision-making depends partly on the surrounding legal, economic and technological environment. A society that protects autonomy needs both capable individuals and institutions subject to meaningful limits."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Interdependence is not necessarily domination",
+      "text": "Modern life depends on shared infrastructure, specialised knowledge and cooperative institutions. Dependence can provide benefits, security and opportunities. The important distinction is whether relationships are fair, accountable and reasonably open to alternatives."
+    },
+    {
+      "title": "Expertise and institutions can protect autonomy",
+      "text": "Scientific institutions, courts, public health agencies, universities and regulators can provide reliable knowledge, protect rights and constrain abuses of power. Institutional criticism should be specific rather than indiscriminate."
+    },
+    {
+      "title": "Individual privacy has legitimate limits",
+      "text": "Privacy rights can coexist with lawful investigations and other legitimate public interests. Restrictions should be grounded in law and meet appropriate tests of necessity and proportionality."
+    },
+    {
+      "title": "Decentralised systems can reproduce existing inequalities",
+      "text": "Distributing technical control does not automatically distribute knowledge, resources or influence equally. Informal hierarchies and unequal participation can persist in ostensibly decentralised communities."
+    },
+    {
+      "title": "Resistance does not guarantee positive outcomes",
+      "text": "Movements opposing existing arrangements can produce constructive reform, but they can also spread misinformation, become authoritarian or replace one unaccountable power structure with another."
+    },
+    {
+      "title": "No individual can achieve complete independence",
+      "text": "People are socially, economically and materially interdependent. A realistic goal is to improve meaningful choice, reduce avoidable vulnerability and establish fair relationships rather than pursue impossible total self-sufficiency."
+    }
+  ],
+  "openQuestions": [
+    "What conditions make individual autonomy meaningful rather than merely formal?",
+    "How can people assess the reliability of information independently?",
+    "Which forms of technological dependency create the greatest barriers to choice?",
+    "How can privacy be protected while preserving legitimate accountability?",
+    "What makes a digital service genuinely interoperable and portable?",
+    "How can communities build transparent and durable self-governing institutions?",
+    "How can citizens exert influence between elections?",
+    "Which forms of collective action are most effective at changing structural incentives?",
+    "How can decentralised systems prevent new concentrations of power?",
+    "What distinguishes constructive scepticism from conspiracy thinking or blanket distrust?",
+    "How can education improve independent judgment without replacing one orthodoxy with another?",
+    "How should individuals balance privacy, convenience, security and participation?",
+    "What practical limits should apply to surveillance by governments and corporations?",
+    "How can institutional power be monitored, challenged and corrected?",
+    "What does a society that meaningfully protects autonomy look like in practice?"
+  ],
+  "sources": [
+    {
+      "id": "ryan-deci-2000",
+      "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+      "author": "Richard M. Ryan and Edward L. Deci",
+      "year": 2000,
+      "publication": "American Psychologist, 55(1), 68–78",
+      "type": "Peer-reviewed theoretical review",
+      "url": "https://doi.org/10.1037/0003-066X.55.1.68",
+      "contribution": "Explains the psychological needs for autonomy, competence and relatedness and their relationship to motivation and well-being.",
+      "limitations": "A psychological theory rather than a complete account of institutional or political autonomy."
+    },
+    {
+      "id": "deci-ryan-2000",
+      "title": "The What and Why of Goal Pursuits: Human Needs and the Self-Determination of Behavior",
+      "author": "Edward L. Deci and Richard M. Ryan",
+      "year": 2000,
+      "publication": "Psychological Inquiry, 11(4), 227–268",
+      "type": "Peer-reviewed theoretical article",
+      "url": "https://doi.org/10.1207/S15327965PLI1104_01",
+      "contribution": "Develops self-determination theory and examines how social contexts support or frustrate psychological needs.",
+      "limitations": "The framework concerns motivation and psychological development; broader institutional conclusions require additional evidence."
+    },
+    {
+      "id": "un-privacy-2021",
+      "title": "The Right to Privacy in the Digital Age",
+      "author": "United Nations General Assembly, Resolution 48/4",
+      "year": 2021,
+      "publication": "Human Rights Council",
+      "type": "International human-rights resolution",
+      "url": "https://mandates.un.org/mandate/A/HRC/RES/48/4",
+      "contribution": "Addresses privacy, surveillance, digital technologies and the relationship between privacy and other fundamental rights.",
+      "limitations": "A normative international instrument, not an empirical assessment of implementation in every jurisdiction."
+    },
+    {
+      "id": "un-privacy-2022",
+      "title": "The Right to Privacy in the Digital Age",
+      "author": "United Nations General Assembly, Resolution 77/211",
+      "year": 2022,
+      "publication": "United Nations General Assembly",
+      "type": "International human-rights resolution",
+      "url": "https://mandates.un.org/mandate/A/RES/77/211",
+      "contribution": "Reaffirms online privacy rights and discusses safeguards, oversight and accountability for emerging technologies.",
+      "limitations": "The resolution articulates international standards; domestic legal effect and implementation vary."
+    },
+    {
+      "id": "un-digital-rights-2023",
+      "title": "Promotion and Protection of Human Rights in the Context of Digital Technologies",
+      "author": "United Nations General Assembly, Resolution 78/213",
+      "year": 2023,
+      "publication": "United Nations General Assembly",
+      "type": "International human-rights resolution",
+      "url": "https://mandates.un.org/mandate/A/RES/78/213",
+      "contribution": "Addresses encryption, anonymity, expression, privacy and the protection of civic activity in digital environments.",
+      "limitations": "A statement of international standards rather than a technical evaluation of particular tools."
+    },
+    {
+      "id": "eff-ssd",
+      "title": "Surveillance Self-Defense",
+      "author": "Electronic Frontier Foundation",
+      "year": null,
+      "publication": "Digital security guidance",
+      "type": "Civil-society technical resource",
+      "url": "https://ssd.eff.org/",
+      "contribution": "Provides practical security guidance based on threat modelling and explains the limitations of privacy and security tools.",
+      "limitations": "Guidance can become outdated as technologies and laws change. It does not guarantee protection against every adversary."
+    },
+    {
+      "id": "ostrom-nobel",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "author": "Elinor Ostrom",
+      "year": 2009,
+      "publication": "Nobel Prize Lecture",
+      "type": "Foundational political-economic research",
+      "url": "https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf",
+      "contribution": "Discusses polycentric governance and principles associated with successful community management of shared resources.",
+      "limitations": "Findings about common-pool resources should not be generalised mechanically to every political or organisational setting."
+    },
+    {
+      "id": "oecd-trust-2026",
+      "title": "Political Voice, Barriers to Participation and Implications for Trust in Government",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Survey on Drivers of Trust in Public Institutions: 2026 Results",
+      "type": "International survey research",
+      "url": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/political-voice-barriers-to-participation-and-implications-for-trust-in-government_08533950.html",
+      "contribution": "Examines perceived political influence, barriers to participation and relationships between political voice and trust.",
+      "limitations": "Survey findings reflect reported perceptions across participating countries, not a universal measure of political autonomy."
+    }
+  ],
+  "methodology": [
+    "Distinguish psychological autonomy, legal rights, political agency and material independence.",
+    "Use peer-reviewed research, international human-rights instruments and established technical guidance.",
+    "Separate normative standards from evidence about actual implementation.",
+    "Evaluate practical alternatives, exit costs and dependencies.",
+    "Treat privacy and security as risk-management problems rather than promises of perfect protection.",
+    "Examine both individual and collective forms of agency.",
+    "Consider institutional benefits as well as institutional risks.",
+    "Distinguish decentralisation from genuine accountability.",
+    "Avoid equating disagreement, dissent or distrust with evidence of wrongdoing.",
+    "Record uncertainty, scope limitations and the possibility of competing explanations."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

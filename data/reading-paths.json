@@ -1,0 +1,188 @@
+{
+  "paths": [
+    {
+      "id": "understanding-consciousness",
+      "title": "Understanding Consciousness",
+      "level": "Intermediate",
+      "duration": "A conceptual journey",
+      "description": "Move from the basic question of subjective experience to neuroscience, competing theories and the philosophical problems that remain unresolved.",
+      "domains": ["Consciousness", "Life", "Philosophy", "Technology"],
+      "steps": [
+        {
+          "title": "Subjective Experience",
+          "domain": "Consciousness",
+          "purpose": "Begin with the central phenomenon: what does it mean for something to be experienced?",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Perception and Cognition",
+          "domain": "Consciousness",
+          "purpose": "Explore how sensory information is processed, interpreted and made available to awareness.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Neuroscience of Consciousness",
+          "domain": "Life",
+          "purpose": "Examine the relationship between brain activity, conscious states and neural correlates.",
+          "href": "/research/consciousness.html"
+        },
+        {
+          "title": "Theories of Consciousness",
+          "domain": "Consciousness",
+          "purpose": "Compare Global Neuronal Workspace Theory, Integrated Information Theory and other scientific proposals.",
+          "href": "/research/consciousness.html#theories"
+        },
+        {
+          "title": "Philosophical Perspectives",
+          "domain": "Philosophy",
+          "purpose": "Examine physicalism, dualism, panpsychism and idealism, including their arguments and objections.",
+          "href": "/research/consciousness.html#perspectives"
+        },
+        {
+          "title": "Artificial Consciousness",
+          "domain": "Technology",
+          "purpose": "Consider whether artificial systems could have subjective experience and what evidence could establish it.",
+          "href": "/research/consciousness.html#claim-register"
+        }
+      ]
+    },
+    {
+      "id": "foundations-of-reality",
+      "title": "Foundations of Reality",
+      "level": "Foundational",
+      "duration": "A cross-disciplinary journey",
+      "description": "Explore existence, physical reality, space and time, and the philosophical assumptions behind our descriptions of the universe.",
+      "domains": ["Reality", "Physics", "Knowledge", "Philosophy"],
+      "steps": [
+        {
+          "title": "Existence and Being",
+          "domain": "Reality",
+          "purpose": "Start with the basic question of what it means for something to exist.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Space and Time",
+          "domain": "Reality",
+          "purpose": "Examine the structure of spatial and temporal relations.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Relativity",
+          "domain": "Physics",
+          "purpose": "Explore how modern physics describes space, time, gravity and observers.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Quantum Physics",
+          "domain": "Physics",
+          "purpose": "Investigate the physical framework governing microscopic systems and its conceptual implications.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Scientific Method",
+          "domain": "Knowledge",
+          "purpose": "Understand how observations, models, experiments and criticism shape scientific knowledge.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Metaphysics",
+          "domain": "Philosophy",
+          "purpose": "Return to the fundamental questions about existence, causation and the nature of reality.",
+          "href": "/knowledge.html#knowledge-domains"
+        }
+      ]
+    },
+    {
+      "id": "understanding-life",
+      "title": "Understanding Life",
+      "level": "Foundational",
+      "duration": "A biological journey",
+      "description": "Follow the study of life from its possible origins through evolution, cellular organisation and ecological relationships.",
+      "domains": ["Life", "Humanity", "Knowledge"],
+      "steps": [
+        {
+          "title": "Origin of Life",
+          "domain": "Life",
+          "purpose": "Examine scientific hypotheses about how living systems could have emerged from non-living chemistry.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Cellular Biology",
+          "domain": "Life",
+          "purpose": "Understand cells as the basic organisational units of known life.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Evolution",
+          "domain": "Life",
+          "purpose": "Study how inherited variation and natural selection contribute to biological change.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Ecology",
+          "domain": "Life",
+          "purpose": "Explore how organisms interact with one another and their environments.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Human Origins",
+          "domain": "Humanity",
+          "purpose": "Place human evolution within the wider history of life.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Scientific Method",
+          "domain": "Knowledge",
+          "purpose": "Consider how evidence from fossils, genetics and comparative biology supports evolutionary explanations.",
+          "href": "/knowledge.html#knowledge-domains"
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-intelligence",
+      "title": "Knowledge and Intelligence",
+      "level": "Intermediate",
+      "duration": "An interdisciplinary journey",
+      "description": "Connect epistemology, information theory, human cognition and artificial intelligence to examine how information becomes knowledge and intelligent behaviour.",
+      "domains": ["Knowledge", "Consciousness", "Technology", "Philosophy"],
+      "steps": [
+        {
+          "title": "Epistemology",
+          "domain": "Philosophy",
+          "purpose": "Investigate what knowledge is and how beliefs can be justified.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Information Theory",
+          "domain": "Knowledge",
+          "purpose": "Study information, uncertainty, communication and the limits of information transmission.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Perception and Cognition",
+          "domain": "Consciousness",
+          "purpose": "Explore how organisms process information and construct representations of their surroundings.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Computing",
+          "domain": "Technology",
+          "purpose": "Understand the computational foundations of information processing.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Artificial Intelligence",
+          "domain": "Technology",
+          "purpose": "Examine computational approaches to learning, reasoning and intelligent behaviour.",
+          "href": "/knowledge.html#knowledge-domains"
+        },
+        {
+          "title": "Philosophy of Science",
+          "domain": "Philosophy",
+          "purpose": "Consider what scientific explanations establish, how models are evaluated and where their limits lie.",
+          "href": "/knowledge.html#knowledge-domains"
+        }
+      ]
+    }
+  ]
+}

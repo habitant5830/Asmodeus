@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trace research claims to their sources, supporting arguments and limitations.">
+  <title>Evidence Register — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css">
+
+  <link rel="stylesheet" href="/styles/identity.css">
+
+  
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="evidence-page">
+    <header class="evidence-intro">
+      <p class="research-status">RESEARCH TRANSPARENCY</p>
+      <h1>Evidence Register</h1>
+      <p>
+        Trace individual research claims to their references.
+        Examine how each source contributes to an argument,
+        what it establishes and what remains unresolved.
+      </p>
+    </header>
+
+    <section class="evidence-method">
+      <h2>How to interpret the relationships</h2>
+      <div class="evidence-relationship-key">
+        <p><span class="evidence-label empirical">Empirical context</span> Research relevant to the factual or experimental basis of a claim.</p>
+        <p><span class="evidence-label theoretical">Theoretical context</span> Explains or develops a theory without necessarily confirming it.</p>
+        <p><span class="evidence-label comparative">Comparative context</span> Compares theories, approaches or explanatory commitments.</p>
+        <p><span class="evidence-label philosophical">Philosophical context</span> Examines conceptual questions, arguments and implications.</p>
+        <p><span class="evidence-label indirect">Indirect context</span> Provides background without directly establishing the claim.</p>
+      </div>
+      <p class="evidence-caution">
+        These relationships are editorial assessments, not automated
+        proof scores. A source's actual findings, methods and limitations
+        must be examined before treating it as support for a claim.
+      </p>
+    </section>
+
+    <div class="evidence-controls">
+      <input id="evidence-search" type="search" placeholder="Search claims or sources..." aria-label="Search evidence">
+      <select id="evidence-relationship" aria-label="Filter by relationship">
+        <option value="all">All relationships</option>
+        <option value="empirical-context">Empirical context</option>
+        <option value="theoretical-context">Theoretical context</option>
+        <option value="comparative-context">Comparative context</option>
+        <option value="philosophical-context">Philosophical context</option>
+        <option value="conceptual-context">Conceptual context</option>
+        <option value="indirect-context">Indirect context</option>
+      </select>
+    </div>
+
+    <p id="evidence-count" aria-live="polite">Loading evidence...</p>
+    <section id="evidence-results" aria-live="polite"></section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="/js/html.js"></script>
+  <script src="/js/evidence.js"></script>
+
+  <script src="/js/identity.js" defer></script>
+
+    <script src="/js/atmosphere.js" defer></script>
+</body>
+</html>

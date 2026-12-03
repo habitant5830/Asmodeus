@@ -1,0 +1,191 @@
+{
+  "id": "attention-economy",
+  "title": "The Attention Economy",
+  "subtitle": "Engagement, advertising incentives and the business of capturing human attention",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Human attention has become an economically valuable resource in digital environments. Advertising, subscriptions, recommendations, notifications and interface design all influence how people interact with online services. This investigation examines the commercial incentives and documented design practices behind those environments without assuming that every platform uses identical methods or that engagement optimisation automatically constitutes behavioural control.",
+  "scope": [
+    "Advertising-funded business models and engagement incentives.",
+    "Recommendation systems and personalised content distribution.",
+    "Persuasive interface design and dark commercial patterns.",
+    "Notifications, infinite scrolling and other engagement mechanisms.",
+    "Behavioural research on social rewards and platform use.",
+    "Consumer autonomy, transparency and European regulation."
+  ],
+  "findings": [
+    {
+      "id": "dark-patterns",
+      "title": "Digital interfaces can be designed to influence consumer decisions",
+      "classification": "Documented regulatory research",
+      "sourceIds": ["ftc-dark-patterns", "oecd-dark-patterns"],
+      "finding": "The FTC's 2022 report, Bringing Dark Patterns to Light, examined interface practices that can obscure, subvert or impair consumer choice. Examples include disguised advertising, misleading urgency, buried disclosures, difficult cancellation procedures and designs that steer people towards sharing personal information.",
+      "significance": "Interface design is not always neutral. The arrangement of options, information and cancellation processes can influence consumer decisions.",
+      "limitations": "Not every persuasive interface is deceptive or harmful. The existence of a particular design pattern does not establish its effect on every user.",
+      "evidenceType": "Regulatory research and policy analysis"
+    },
+    {
+      "id": "commercial-incentives",
+      "title": "Some digital business models create incentives to capture attention",
+      "classification": "Documented economic mechanism",
+      "sourceIds": ["oecd-dark-patterns", "ftc-dark-patterns"],
+      "finding": "The OECD describes dark commercial patterns as practices that can encourage consumers to give up more money, personal data or attention time than they intended. Such practices can be connected to the underlying business models of online services.",
+      "significance": "Where revenue depends on advertising exposure, subscriptions or commercial conversion, design decisions can affect the amount and quality of attention directed towards a service.",
+      "limitations": "Business models vary. An economic incentive does not prove that every company deliberately exploits users or that every design decision is made to maximise engagement.",
+      "evidenceType": "International policy research"
+    },
+    {
+      "id": "social-reward-learning",
+      "title": "Social rewards can influence online posting behaviour",
+      "classification": "Documented empirical research",
+      "sourceIds": ["social-reward-learning"],
+      "finding": "A 2021 study analysed more than one million posts from over 4,000 individuals and used an online experiment to examine reward-learning mechanisms in social-media behaviour. Its results supported the proposition that social rewards can influence posting patterns.",
+      "significance": "Feedback mechanisms such as likes and other social responses can interact with human learning processes and influence repeated online behaviour.",
+      "limitations": "The study does not establish that all users are equally affected, that all platform activity is compulsive, or that reward-learning mechanisms explain every form of social-media use."
+    },
+    {
+      "id": "recommendation-personalisation",
+      "title": "Personalised recommendations can affect platform engagement",
+      "classification": "Documented empirical research",
+      "sourceIds": ["dekker-personalisation"],
+      "finding": "A 2025 study involving 88 TikTok users compared a baseline period with a week using a less personalised feed. During the less personalised period, participants' daily frequency and duration of use decreased, while perceived control increased and enjoyment decreased.",
+      "significance": "This study provides experimental evidence that personalisation can affect how people interact with a particular social-media service.",
+      "limitations": "The sample was relatively small, the observation period was short, and the results should not be generalised to every platform or population."
+    },
+    {
+      "id": "dsa-recommenders",
+      "title": "European law requires transparency about recommender systems",
+      "classification": "Documented legislation",
+      "sourceIds": ["digital-services-act"],
+      "finding": "Article 27 of the EU Digital Services Act requires online platforms using recommender systems to explain their main parameters in clear language and describe options available to users to modify or influence those parameters. Article 38 establishes an additional requirement for very large online platforms and search engines to offer at least one recommender option that is not based on profiling.",
+      "significance": "Recommendation systems are recognised as an important part of the information environment and are subject to transparency and user-choice requirements under EU law.",
+      "limitations": "Legal transparency requirements do not mean that every algorithm is fully disclosed or that users can directly inspect all ranking decisions. The scope of individual obligations depends on the relevant provision and service."
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Attention can become a commercial resource",
+      "text": "Where a service earns revenue from advertising exposure or repeated interactions, attention can have economic value. This creates incentives to design products that encourage continued use."
+    },
+    {
+      "title": "Interface architecture influences available choices",
+      "text": "Defaults, visual hierarchy, notifications, friction and cancellation procedures can influence how easily users exercise their preferences. These mechanisms can be used helpfully or exploitatively."
+    },
+    {
+      "title": "Personalisation changes the information environment",
+      "text": "Recommendation systems select and rank content using signals and design objectives. This can improve relevance while also narrowing or reshaping what an individual encounters."
+    },
+    {
+      "title": "Engagement metrics are not measures of wellbeing",
+      "text": "Time spent, clicks, return frequency and interaction rates measure behaviour. They do not independently establish whether a service improves knowledge, happiness, autonomy or social connection."
+    },
+    {
+      "title": "The commercial and social effects are interconnected",
+      "text": "Advertising incentives, personalisation, social feedback and interface design can operate together. Their combined effects should be investigated rather than attributing every outcome to a single feature."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Engagement can reflect genuine value",
+      "text": "People may spend substantial time on a service because it provides education, entertainment, meaningful relationships, creative opportunities or useful information."
+    },
+    {
+      "title": "Personalisation can improve discovery",
+      "text": "Recommendation systems can reduce information overload and help people discover relevant material they would otherwise miss."
+    },
+    {
+      "title": "Users retain agency",
+      "text": "People can interpret, reject, modify or discontinue digital services. Their responses differ according to preferences, circumstances and available alternatives."
+    },
+    {
+      "title": "Not all business models depend on attention maximisation",
+      "text": "Subscription services, public-interest platforms, open-source projects and utility applications can have different incentives and product priorities."
+    },
+    {
+      "title": "Effects require careful causal research",
+      "text": "Observing heavy platform use does not establish that interface design caused it. Individual preferences, social needs, work requirements and external circumstances can also explain usage."
+    }
+  ],
+  "openQuestions": [
+    "How do different advertising and subscription models influence interface design?",
+    "Which engagement mechanisms have measurable effects on sustained attention?",
+    "How do recommendation objectives differ between platforms?",
+    "What is the relationship between engagement optimisation and user wellbeing?",
+    "How effective are user controls and non-profiled recommendation options in practice?",
+    "How do interface design practices affect children and other potentially vulnerable groups?",
+    "What would a genuinely user-centred digital business model look like?"
+  ],
+  "sources": [
+    {
+      "id": "ftc-dark-patterns",
+      "title": "Bringing Dark Patterns to Light",
+      "author": "Federal Trade Commission",
+      "year": 2022,
+      "publication": "FTC Staff Report",
+      "type": "Regulatory research",
+      "jurisdiction": "United States",
+      "url": "https://www.ftc.gov/reports/bringing-dark-patterns-light",
+      "contribution": "Examines interface designs that can impair consumer choice, including disguised advertisements, misleading urgency and difficult cancellation processes.",
+      "limitations": "The report discusses a range of practices and contexts; it does not establish that every persuasive interface is unlawful or harmful."
+    },
+    {
+      "id": "oecd-dark-patterns",
+      "title": "Dark Commercial Patterns",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2022,
+      "publication": "OECD Digital Economy Papers",
+      "type": "International policy research",
+      "jurisdiction": "International",
+      "url": "https://www.oecd.org/en/topics/dark-commercial-patterns.html",
+      "contribution": "Provides a framework for understanding digital choice architecture, commercial incentives and practices that can impair consumer autonomy.",
+      "limitations": "The report identifies areas of concern and evidence gaps; prevalence and effects vary by practice and context."
+    },
+    {
+      "id": "digital-services-act",
+      "title": "Regulation (EU) 2022/2065 — Digital Services Act",
+      "author": "European Parliament and Council of the European Union",
+      "year": 2022,
+      "publication": "Official Journal of the European Union",
+      "type": "Legislation",
+      "jurisdiction": "European Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065",
+      "contribution": "Establishes transparency requirements for recommender systems and additional obligations for very large online platforms and search engines.",
+      "limitations": "Specific obligations depend on the relevant article, service category and legal circumstances."
+    },
+    {
+      "id": "social-reward-learning",
+      "title": "A computational reward learning account of social media engagement",
+      "author": "Minae K. et al. — see publication record",
+      "year": 2021,
+      "publication": "Nature Communications",
+      "type": "Peer-reviewed empirical research",
+      "jurisdiction": "International research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33637702/",
+      "contribution": "Examines reward-learning mechanisms in social-media posting behaviour using large-scale observational data and an online experiment.",
+      "limitations": "The results concern specific behaviours and study designs; they do not establish universal addiction or behavioural control."
+    },
+    {
+      "id": "dekker-personalisation",
+      "title": "For you vs. for everyone: The effectiveness of algorithmic personalization in driving social media engagement",
+      "author": "Cynthia A. Dekker, Susanne E. Baumgartner and Sindy R. Sumter",
+      "year": 2025,
+      "publication": "Telematics and Informatics, Volume 101, Article 102300",
+      "type": "Peer-reviewed empirical research",
+      "jurisdiction": "International research",
+      "url": "https://doi.org/10.1016/j.tele.2025.102300",
+      "contribution": "Examines changes in TikTok use when participants switch to a less personalised feed.",
+      "limitations": "The study involved 88 participants and a short intervention period, limiting generalisation."
+    }
+  ],
+  "methodology": [
+    "Distinguish commercial incentives from demonstrated organisational intentions.",
+    "Use regulatory reports, legislation and peer-reviewed empirical studies.",
+    "Separate engagement metrics from psychological or social wellbeing.",
+    "Distinguish correlation, experimental evidence and causal conclusions.",
+    "Avoid treating all recommendation systems and platforms as equivalent.",
+    "Record sample sizes, observation periods and study limitations.",
+    "Examine benefits and harms of personalisation together.",
+    "Update the analysis when new research or regulatory decisions become available."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

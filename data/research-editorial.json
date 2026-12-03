@@ -1,0 +1,35 @@
+{
+  "consciousness": {
+    "title": "Consciousness",
+    "version": "1.0",
+    "status": "Developing",
+    "created": "2026-12-03",
+    "lastUpdated": "2026-12-03",
+    "reviewed": null,
+    "reviewType": "Editorial review pending",
+    "authorship": "Asmodeus editorial project",
+    "scope": "An interdisciplinary introduction to consciousness, covering neuroscience, cognitive science, philosophy and unresolved research questions.",
+    "methodology": [
+      "Distinguish empirical findings from theoretical interpretations and philosophical arguments.",
+      "Prefer peer-reviewed research and established academic reference works for substantive claims.",
+      "Link important claims to identifiable sources.",
+      "Describe limitations and competing explanations rather than presenting uncertainty as settled fact.",
+      "Update references and article content when relevant research or corrections warrant revision."
+    ],
+    "limitations": [
+      "This article is an educational synthesis, not a systematic review or meta-analysis.",
+      "The initial source collection is selective and does not represent every major position in consciousness research.",
+      "The philosophical positions discussed are broad families of views; individual versions can differ substantially.",
+      "No independent external peer review has been completed."
+    ],
+    "history": [
+      {
+        "version": "1.0",
+        "date": "2026-12-03",
+        "type": "Initial publication",
+        "description": "Created the initial interdisciplinary introduction to consciousness."
+      }
+    ],
+    "corrections": []
+  }
+}

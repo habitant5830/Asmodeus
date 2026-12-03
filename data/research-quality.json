@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-12-03",
+  "policy": {
+    "title": "Asmodeus Research Quality Framework",
+    "principle": "Research quality must be assessed through transparent criteria, documented reasoning and explicit limitations. No single indicator establishes reliability.",
+    "prohibition": "Editorial assessment must never be represented as independent peer review.",
+    "scope": "The framework evaluates research methodology, evidence, source quality, reasoning, uncertainty, competing explanations and editorial transparency."
+  },
+  "criteria": [
+    {
+      "id": "source-quality",
+      "name": "Source quality and provenance",
+      "question": "Are the sources identifiable, accessible and appropriate to the claims being examined?",
+      "assessment": [
+        "Publication and authorship are identifiable.",
+        "Primary research is distinguished from reviews, commentary and secondary summaries.",
+        "Publication venue and editorial process are considered.",
+        "Potential conflicts of interest and funding are disclosed where known.",
+        "References are sufficiently detailed for independent retrieval."
+      ]
+    },
+    {
+      "id": "methodology",
+      "name": "Methodological rigour",
+      "question": "Are the methods appropriate to the research question?",
+      "assessment": [
+        "Research design and methods are described.",
+        "Sample selection, measurement and operational definitions are examined where relevant.",
+        "Potential biases and confounding variables are considered.",
+        "Statistical methods and uncertainty are assessed where applicable.",
+        "Methodological limitations are disclosed."
+      ]
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence and corroboration",
+      "question": "How strongly does the available evidence support the stated conclusions?",
+      "assessment": [
+        "Claims are linked to relevant evidence.",
+        "Evidence is distinguished from interpretation.",
+        "Independent corroboration is considered.",
+        "Contradictory and null findings are not ignored.",
+        "The strength of the conclusion does not exceed the evidence."
+      ]
+    },
+    {
+      "id": "reasoning",
+      "name": "Logical and analytical integrity",
+      "question": "Does the argument follow from its premises and evidence?",
+      "assessment": [
+        "Premises are stated clearly.",
+        "Causal claims are distinguished from correlations.",
+        "Alternative explanations are considered.",
+        "Unwarranted generalisations and false dichotomies are avoided.",
+        "Uncertainty and unresolved disagreements are acknowledged."
+      ]
+    },
+    {
+      "id": "counterevidence",
+      "name": "Counterevidence and competing explanations",
+      "question": "Has the research engaged fairly with significant objections?",
+      "assessment": [
+        "Relevant opposing findings are included.",
+        "Strong versions of competing arguments are considered.",
+        "Evidence against the preferred interpretation is disclosed.",
+        "Unresolved contradictions are identified.",
+        "Conclusions remain open to revision."
+      ]
+    },
+    {
+      "id": "transparency",
+      "name": "Transparency and reproducibility",
+      "question": "Can readers understand how the conclusions were reached?",
+      "assessment": [
+        "Scope and research questions are explicit.",
+        "Selection and interpretation of sources are explained.",
+        "Data, code or supplementary materials are linked when available.",
+        "Editorial decisions and revisions are recorded.",
+        "Corrections can be submitted and tracked."
+      ]
+    }
+  ],
+  "ratingScale": [
+    {
+      "value": "not-assessed",
+      "label": "Not assessed",
+      "description": "No substantive assessment has been completed."
+    },
+    {
+      "value": "insufficient-information",
+      "label": "Insufficient information",
+      "description": "Available information does not permit a responsible assessment."
+    },
+    {
+      "value": "significant-concerns",
+      "label": "Significant concerns",
+      "description": "Important methodological, evidential or reasoning problems remain."
+    },
+    {
+      "value": "mixed",
+      "label": "Mixed",
+      "description": "Some aspects are adequately supported while others have meaningful limitations."
+    },
+    {
+      "value": "well-supported",
+      "label": "Well-supported",
+      "description": "The assessed aspect is supported by appropriate evidence and reasoning, subject to stated limitations."
+    }
+  ],
+  "reviewTypes": [
+    {
+      "id": "editorial",
+      "name": "Editorial review",
+      "description": "Assessment conducted by the Asmodeus editorial project. This is not independent peer review."
+    },
+    {
+      "id": "external-expert",
+      "name": "External expert review",
+      "description": "Review by an identified external subject specialist. Reviewer identity and scope should be disclosed where permission allows."
+    },
+    {
+      "id": "peer-reviewed",
+      "name": "Independent peer review",
+      "description": "A documented independent peer-review process. The review process and publication status must be verifiable."
+    },
+    {
+      "id": "methodological-audit",
+      "name": "Methodological audit",
+      "description": "Focused examination of methods, data, analysis or reproducibility."
+    }
+  ],
+  "records": []
+}

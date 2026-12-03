@@ -1,0 +1,178 @@
+{
+  "id": "surveillance",
+  "title": "Surveillance and the Data Economy",
+  "subtitle": "Who collects information, who benefits, and who has control?",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Modern surveillance is not limited to government monitoring. Commercial applications, advertising infrastructure, data brokers, analytics providers and public institutions can all participate in the collection, processing and exchange of personal information. This investigation examines documented mechanisms rather than assuming a single coordinated surveillance system.",
+  "scope": [
+    "Commercial collection of personal and behavioural information.",
+    "Location tracking and sensitive-location inference.",
+    "Data brokerage and onward transfers.",
+    "Social-media and video-streaming data practices.",
+    "Legal protections, oversight and accountability in Europe."
+  ],
+  "findings": [
+    {
+      "id": "ftc-platform-data",
+      "title": "Extensive collection by social-media and video-streaming services",
+      "classification": "Documented",
+      "sourceIds": ["ftc-social-media-report"],
+      "finding": "A 2024 US Federal Trade Commission staff report examining social-media and video-streaming companies described extensive collection of information about users and non-users. The report found that some companies collected information from activity both on and off their services, used inferred information, obtained data from third parties, and retained large quantities of information for extended periods.",
+      "significance": "The report documents a commercial data ecosystem that can extend beyond the information a person deliberately submits to a particular service.",
+      "limitations": "The FTC explicitly notes that individual findings do not necessarily apply to every company examined. The report concerns the companies and practices within its study and should not be generalised to every digital service.",
+      "evidenceType": "Regulatory staff report"
+    },
+    {
+      "id": "ftc-location-brokers",
+      "title": "Sensitive location information sold by data brokers",
+      "classification": "Documented",
+      "sourceIds": ["ftc-gravy-analytics"],
+      "finding": "In December 2024, the FTC announced action against Gravy Analytics and Venntel concerning the collection, use and sale of sensitive location information. The agency's complaint alleged that location data could be used to identify visits to sensitive places, including health-related locations and places of worship. The proposed settlement included restrictions on the use and sale of sensitive location data.",
+      "significance": "Location histories can reveal sensitive patterns of behaviour even when a dataset does not contain a person's name in an obvious field.",
+      "limitations": "The announcement describes allegations and a proposed consent agreement. It is evidence of a specific enforcement action, not proof that every data broker engages in the same conduct.",
+      "evidenceType": "Regulatory enforcement action"
+    },
+    {
+      "id": "ftc-mobilewalla",
+      "title": "Collection of location information through advertising infrastructure",
+      "classification": "Documented",
+      "sourceIds": ["ftc-mobilewalla"],
+      "finding": "In December 2024, the FTC announced a proposed order involving Mobilewalla. Its complaint alleged that the company collected large quantities of advertising identifiers associated with precise location data, including information obtained through real-time advertising exchanges, and used location information to create audience segments.",
+      "significance": "The case illustrates how data collection can involve multiple actors and technical systems beyond a direct relationship between a person and an application.",
+      "limitations": "The underlying conduct is described in an FTC complaint and proposed settlement. Allegations and proposed orders must be distinguished from final judicial findings.",
+      "evidenceType": "Regulatory enforcement action"
+    },
+    {
+      "id": "gdpr-principles",
+      "title": "European data protection law establishes processing principles",
+      "classification": "Documented",
+      "sourceIds": ["gdpr"],
+      "finding": "The GDPR establishes principles including lawfulness, fairness, transparency, purpose limitation, data minimisation, accuracy, storage limitation, security and accountability. Processing generally requires an applicable lawful basis under Article 6. Additional conditions apply to special categories of personal data.",
+      "significance": "Commercial data collection in the European Economic Area operates within a legal framework that places obligations on organisations processing personal data and provides rights to individuals.",
+      "limitations": "The existence of legal protections does not establish universal compliance or eliminate enforcement difficulties. The application of particular provisions depends on the facts, legal basis and applicable exceptions.",
+      "evidenceType": "Legislation"
+    },
+    {
+      "id": "location-data-reidentification",
+      "title": "Removing names does not necessarily eliminate privacy risks",
+      "classification": "Documented",
+      "sourceIds": ["ftc-data-collectors"],
+      "finding": "FTC analysis of location and browsing datasets has highlighted that information can remain sensitive even when traditional identifiers such as names are absent. Precise patterns and contextual information can make attribution or re-identification possible.",
+      "significance": "Claims that information is anonymous should be assessed against the actual precision, uniqueness and context of the dataset rather than accepted solely on the basis of removed names.",
+      "limitations": "Re-identification risk varies with the dataset, auxiliary information, technical methods and access conditions. It does not mean every anonymised dataset can automatically be linked to a specific person.",
+      "evidenceType": "Regulatory analysis"
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Information asymmetry",
+      "text": "Organisations that collect and analyse personal information may have substantially more visibility into data flows than the individuals whose information is processed."
+    },
+    {
+      "title": "Commercial incentives",
+      "text": "Advertising, analytics, personalisation and data brokerage can create financial incentives to collect and retain information. The strength of those incentives varies by business model."
+    },
+    {
+      "title": "Distributed surveillance infrastructure",
+      "text": "Commercial tracking can involve applications, software development kits, advertising exchanges, analytics providers and data brokers. A distributed system does not require one central organisation to coordinate every participant."
+    },
+    {
+      "title": "Privacy as a governance question",
+      "text": "The practical protection of privacy depends on technical safeguards, enforceable law, organisational accountability, oversight and individuals' ability to exercise their rights."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Not all data collection is inherently abusive",
+      "text": "Personal information can be processed for legitimate purposes such as delivering requested services, preventing fraud, maintaining security and conducting properly governed research."
+    },
+    {
+      "title": "Legal frameworks can constrain processing",
+      "text": "Data protection law, regulatory enforcement, judicial review and privacy engineering can restrict certain practices and provide remedies."
+    },
+    {
+      "title": "Different services have different practices",
+      "text": "A finding about one company, product or data broker cannot establish that all digital services collect, sell or retain information in the same way."
+    },
+    {
+      "title": "Data collection does not prove behavioural control",
+      "text": "The ability to observe or infer behaviour is not the same as the ability to predict, manipulate or control an individual's decisions."
+    }
+  ],
+  "openQuestions": [
+    "How do data flows differ between applications, operating systems, advertising exchanges and data brokers?",
+    "How effectively can individuals discover which organisations hold their information?",
+    "How often do data brokers receive information whose original collection lacked meaningful consent?",
+    "What practical barriers limit regulatory enforcement across borders?",
+    "How effective are anonymisation and pseudonymisation under realistic conditions?",
+    "How do commercial surveillance practices differ between jurisdictions?"
+  ],
+  "sources": [
+    {
+      "id": "ftc-social-media-report",
+      "title": "A Look Behind the Screens: Examining the Data Practices of Social Media and Video Streaming Services",
+      "author": "Federal Trade Commission",
+      "year": 2024,
+      "type": "Regulatory staff report",
+      "jurisdiction": "United States",
+      "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/Social-Media-6b-Report-9-11-2024.pdf",
+      "contribution": "Documents findings from an FTC study of data collection, use, disclosure, retention, advertising and automated decision-making practices.",
+      "limitations": "The report's findings are not necessarily applicable to every company examined."
+    },
+    {
+      "id": "ftc-gravy-analytics",
+      "title": "FTC Takes Action Against Gravy Analytics and Venntel",
+      "author": "Federal Trade Commission",
+      "year": 2024,
+      "type": "Regulatory enforcement announcement",
+      "jurisdiction": "United States",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-gravy-analytics-venntel-unlawfully-selling-location-data-tracking-consumers",
+      "contribution": "Describes allegations and proposed restrictions concerning the collection and sale of sensitive location data.",
+      "limitations": "The announcement describes an enforcement action and proposed settlement, not a universal finding about the data-broker industry."
+    },
+    {
+      "id": "ftc-mobilewalla",
+      "title": "FTC Takes Action Against Mobilewalla for Collecting and Selling Sensitive Location Data",
+      "author": "Federal Trade Commission",
+      "year": 2024,
+      "type": "Regulatory enforcement announcement",
+      "jurisdiction": "United States",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-takes-action-against-mobilewalla-collecting-selling-sensitive-location-data",
+      "contribution": "Describes allegations involving advertising identifiers, precise location data, audience segments and real-time bidding infrastructure.",
+      "limitations": "The complaint and proposed order must be distinguished from a final adjudication."
+    },
+    {
+      "id": "gdpr",
+      "title": "Regulation (EU) 2016/679 — General Data Protection Regulation",
+      "author": "European Parliament and Council of the European Union",
+      "year": 2016,
+      "type": "Legislation",
+      "jurisdiction": "European Union and European Economic Area framework",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679",
+      "contribution": "Establishes data protection principles, lawful bases for processing, rights of individuals and organisational obligations.",
+      "limitations": "Legal interpretation and application depend on specific circumstances, national implementation and relevant case law."
+    },
+    {
+      "id": "ftc-data-collectors",
+      "title": "FTC Cracks Down on Mass Data Collectors: A Closer Look at Avast, X-Mode, and InMarket",
+      "author": "Federal Trade Commission",
+      "year": 2024,
+      "type": "Regulatory analysis",
+      "jurisdiction": "United States",
+      "url": "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/03/ftc-cracks-down-mass-data-collectors-closer-look-avast-x-mode-inmarket",
+      "contribution": "Explains why browsing and location datasets can remain sensitive even without conventional direct identifiers.",
+      "limitations": "The analysis concerns specific regulatory matters and does not imply that all de-identified datasets are re-identifiable."
+    }
+  ],
+  "methodology": [
+    "Prefer primary legislation, regulatory reports, enforcement documents and original research.",
+    "Distinguish regulatory allegations from final decisions and established facts.",
+    "Record jurisdiction and publication date for every source.",
+    "Do not generalise individual enforcement cases to an entire industry.",
+    "Separate documented mechanisms from interpretations of their social consequences.",
+    "Include credible counterarguments and evidence gaps.",
+    "Update findings when significant corrections, decisions or new evidence emerge."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

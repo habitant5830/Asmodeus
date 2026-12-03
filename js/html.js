@@ -6,8 +6,9 @@ const header = `
     </div>
     <nav>
       <a href="/index.html">Home</a>
+      <a href="/knowledge.html">Knowledge</a>
+      <a href="/search.html">Search</a>
       <a href="/articles.html">Writings</a>
-      <a href="/about.html">About</a>
     </nav>
   </header>
 `;
@@ -20,9 +21,15 @@ if (headerPlace) {
 
 // footer
 const footer = `
-    <footer>
-      <a href="privacy.html">Privacy Policy</a>
-    </footer>
+  <footer class="asmodeus-footer">
+    <nav class="asmodeus-footer-links" aria-label="Footer">
+      <a href="/about.html">About</a>
+      <a href="/privacy.html">Privacy Policy</a>
+    </nav>
+    <p class="asmodeus-copyright">
+      &copy; ${new Date().getFullYear()} Asmodeus. All rights reserved.
+    </p>
+  </footer>
 `;
 
 const footerPlace = document.getElementById("footer");

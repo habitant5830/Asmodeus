@@ -1,0 +1,218 @@
+{
+  "id": "institutional-power",
+  "title": "Institutional Power",
+  "subtitle": "Lobbying, regulatory capture, political access and the structures of influence",
+  "status": "Initial evidence review",
+  "lastUpdated": "2026-12-03",
+  "introduction": "Institutions distribute authority, resources and decision-making power. Governments, regulators, corporations, financial institutions and organised interest groups interact through formal procedures and informal networks. This investigation examines how those relationships can shape public decisions, where legitimate participation can become undue influence, and what evidence is required to establish that influence in a particular case.",
+  "scope": [
+    "Lobbying and access to policymakers.",
+    "Regulatory capture and institutional dependence.",
+    "Conflicts of interest and revolving-door employment.",
+    "Professional networks, shared assumptions and cultural capture.",
+    "Transparency, accountability and institutional oversight.",
+    "Concentrated economic resources and unequal access to decision-making.",
+    "The distinction between institutional influence and direct control."
+  ],
+  "findings": [
+    {
+      "id": "lobbying-framework-gaps",
+      "title": "Lobbying safeguards remain uneven across countries",
+      "classification": "Documented international policy assessment",
+      "sourceIds": ["oecd-integrity-2026"],
+      "finding": "The OECD's 2026 Anti-Corruption and Integrity Outlook finds that lobbying remains among the least regulated areas of public integrity across OECD and partner countries. It reports that OECD member countries meet an average of 43% of the assessed criteria for lobbying regulation. The report also identifies weaknesses in the practical transparency and monitoring of lobbying activity.",
+      "significance": "Formal access to decision-makers and the transparency of that access are important components of institutional accountability.",
+      "limitations": "The OECD indicators assess regulatory frameworks and their implementation. They do not establish that a particular policy decision was caused by lobbying.",
+      "evidenceType": "Comparative public-integrity assessment"
+    },
+    {
+      "id": "lobbying-legitimate-and-risky",
+      "title": "Lobbying can provide expertise while creating risks of unequal influence",
+      "classification": "Documented policy research",
+      "sourceIds": ["oecd-lobbying-2021", "oecd-integrity-2026"],
+      "finding": "The OECD recognises lobbying as a legitimate part of democratic participation. It can provide policymakers with technical knowledge, evidence and information about affected interests. The same process can create risks when some groups enjoy disproportionate access, when information is selectively presented, or when influence is exercised through opaque or deceptive practices.",
+      "significance": "The relevant question is not whether lobbying exists, but whether participation is transparent, fairly accessible and subject to integrity safeguards.",
+      "limitations": "Unequal access is a risk factor, not proof of corruption. Different groups may have legitimate reasons to communicate with public officials.",
+      "evidenceType": "International policy research"
+    },
+    {
+      "id": "eu-transparency",
+      "title": "The European Union publishes information about organised interest representation",
+      "classification": "Documented institutional transparency mechanism",
+      "sourceIds": ["eu-transparency-register"],
+      "finding": "The EU Transparency Register identifies organisations and individuals seeking to influence EU policy and law-making, including information about represented interests and declared resources. EU institutions also publish information about certain meetings between decision-makers and registered interest representatives.",
+      "significance": "Public registers and meeting disclosures allow researchers and citizens to investigate who seeks access to policymakers and which interests are represented.",
+      "limitations": "The register does not cover every form of influence or all national-level lobbying. Registration and disclosure cannot, by themselves, reveal the full substance or effect of every interaction.",
+      "evidenceType": "Official EU institutional documentation"
+    },
+    {
+      "id": "revolving-door",
+      "title": "Movement between public office and private employment creates conflicts-of-interest risks",
+      "classification": "Documented international policy assessment",
+      "sourceIds": ["oecd-conflicts-2026"],
+      "finding": "The OECD's 2026 assessment reports that 75% of OECD member countries have established cooling-off periods for public officials in regulation. However, it also identifies substantial weaknesses in monitoring post-employment restrictions in practice. Such transitions can create risks where former officials use privileged information, relationships or policy knowledge in ways that conflict with their public responsibilities.",
+      "significance": "Conflict-of-interest safeguards must address not only conduct during public service but also relevant employment and representation after officials leave office.",
+      "limitations": "Employment in a regulated industry is not inherently evidence of misconduct or capture. Individual circumstances, disclosure requirements and applicable restrictions matter.",
+      "evidenceType": "Comparative governance research"
+    },
+    {
+      "id": "regulatory-capture",
+      "title": "Regulatory capture is a recognised subject of economic and political research",
+      "classification": "Documented academic research",
+      "sourceIds": ["dalbo-capture-review"],
+      "finding": "Ernesto Dal Bó's 2006 review examines theoretical and empirical research on regulatory capture. It discusses several potential mechanisms, including informational lobbying, regulatory discretion, revolving doors, pressure on regulators and influence over committees.",
+      "significance": "Regulatory outcomes can be shaped by more than explicit bribery. Institutional structures, information dependencies and repeated interactions can also affect decision-making.",
+      "limitations": "The existence of theoretical mechanisms does not establish that capture has occurred in a particular regulator or policy area. Evidence must be examined case by case.",
+      "evidenceType": "Peer-reviewed academic literature review"
+    },
+    {
+      "id": "cultural-capture",
+      "title": "Influence can operate through professional networks and shared assumptions",
+      "classification": "Documented systematic review",
+      "sourceIds": ["cultural-capture-review"],
+      "finding": "A 2025 systematic review of 39 studies on cultural capture identifies recurring mechanisms associated with closeness, homogeneity, avoidance, identities and networks. It examines how regulators may come to share assumptions or perspectives with the industries they oversee.",
+      "significance": "Institutional influence may be subtle and difficult to detect through financial disclosures alone. Professional culture, recruitment patterns and networks can also matter.",
+      "limitations": "The review synthesises a developing literature. Shared professional knowledge or social contact does not automatically demonstrate biased decisions or capture.",
+      "evidenceType": "Peer-reviewed systematic review"
+    }
+  ],
+  "interpretations": [
+    {
+      "title": "Access is a potential source of influence",
+      "text": "Repeated access to decision-makers can provide opportunities to frame problems, supply information and advocate particular solutions. The extent of actual influence must be established through records, decision histories and evidence of policy changes."
+    },
+    {
+      "title": "Information asymmetry can create institutional dependence",
+      "text": "Regulators often oversee technically complex industries. If an institution depends heavily on information supplied by the organisations it regulates, it may struggle to independently assess competing claims."
+    },
+    {
+      "title": "Influence can be structural rather than conspiratorial",
+      "text": "Shared professional backgrounds, institutional incentives and dependence on private expertise can produce similar policy preferences without requiring secret coordination or a single controlling organisation."
+    },
+    {
+      "title": "Economic resources can affect participation",
+      "text": "Organisations with substantial financial and professional resources may be better positioned to maintain policy teams, commission research and participate in consultations. This can create unequal opportunities to shape policy debates."
+    },
+    {
+      "title": "Formal independence does not eliminate informal pressure",
+      "text": "A regulator may have legal independence while still facing resource constraints, information dependencies, political pressure or professional incentives that affect its practical autonomy."
+    },
+    {
+      "title": "Transparency is necessary but not sufficient",
+      "text": "Registers, meeting disclosures and conflict-of-interest rules make some influence visible. Their effectiveness also depends on completeness, enforcement, verification and public access to decision-making records."
+    }
+  ],
+  "counterarguments": [
+    {
+      "title": "Lobbying is a legitimate democratic activity",
+      "text": "Businesses, unions, civil society organisations, researchers and individuals can provide relevant information and advocate for their interests. Excluding organised interests would not necessarily produce better or more democratic decisions."
+    },
+    {
+      "title": "Expertise is not the same as capture",
+      "text": "Regulators may need industry knowledge to understand complex technologies, financial markets and safety issues. Consultation can improve the quality of policy when competing perspectives are considered."
+    },
+    {
+      "title": "Similar policy preferences do not prove coordination",
+      "text": "Different organisations can reach similar conclusions because they face similar evidence, economic conditions or technical constraints. Similar outcomes alone do not establish a coordinated plan."
+    },
+    {
+      "title": "Institutional constraints can limit private influence",
+      "text": "Courts, legislatures, independent regulators, journalists, elections, auditors and civil society can expose or constrain improper influence."
+    },
+    {
+      "title": "Employment transitions can transfer useful expertise",
+      "text": "Movement between public and private sectors can support knowledge exchange. The concern is unmanaged conflicts of interest, privileged access and misuse of confidential information, not employment mobility itself."
+    }
+  ],
+  "openQuestions": [
+    "Which industries receive the greatest access to policymakers in specific jurisdictions?",
+    "How much influence do lobbying expenditures have on measurable policy outcomes?",
+    "How often do regulators rely on information supplied by the industries they oversee?",
+    "How effective are cooling-off periods and post-employment restrictions in practice?",
+    "Can professional networks and shared institutional cultures be measured without confusing familiarity with misconduct?",
+    "How does concentrated corporate ownership affect political participation and public debate?",
+    "Which institutional transparency mechanisms produce meaningful accountability rather than disclosure alone?",
+    "How can researchers distinguish legitimate policy consultation from undue influence?",
+    "What evidence would demonstrate that a particular institution has been captured?"
+  ],
+  "sources": [
+    {
+      "id": "oecd-integrity-2026",
+      "title": "Anti-Corruption and Integrity Outlook 2026: Harnessing the Integrity Advantage",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Publishing",
+      "type": "Comparative international policy research",
+      "url": "https://doi.org/10.1787/16708b78-en",
+      "contribution": "Assesses lobbying frameworks, transparency, beneficial ownership disclosure and institutional safeguards across OECD and partner countries.",
+      "limitations": "Comparative indicators assess rules and implementation, not the causal influence of lobbying on individual decisions."
+    },
+    {
+      "id": "oecd-lobbying-2021",
+      "title": "Lobbying in the 21st Century: Transparency, Integrity and Access",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2021,
+      "publication": "OECD Publishing",
+      "type": "International policy research",
+      "url": "https://doi.org/10.1787/c6d8eff8-en",
+      "contribution": "Examines lobbying as a legitimate form of political participation and identifies risks of undue influence, unequal access and opaque practices.",
+      "limitations": "The report synthesises research and country assessments; findings must be interpreted in their jurisdictional context."
+    },
+    {
+      "id": "eu-transparency-register",
+      "title": "European Union Transparency Register",
+      "author": "European Parliament, Council of the European Union and European Commission",
+      "year": 2021,
+      "publication": "Interinstitutional Transparency Register",
+      "type": "Official institutional register",
+      "url": "https://transparency-register.europa.eu/",
+      "contribution": "Provides public information about organised interest representatives, declared interests and resources involved in influencing EU policy and law-making.",
+      "limitations": "It does not cover every form of influence or all lobbying conducted at national level. Some activities are outside its scope."
+    },
+    {
+      "id": "oecd-conflicts-2026",
+      "title": "Anti-Corruption and Integrity Outlook 2026 — Conflict of Interest",
+      "author": "Organisation for Economic Co-operation and Development",
+      "year": 2026,
+      "publication": "OECD Publishing",
+      "type": "Comparative governance research",
+      "url": "https://www.oecd.org/en/publications/anti-corruption-and-integrity-outlook-2026_16708b78-en/full-report/component-7.html",
+      "contribution": "Assesses conflict-of-interest frameworks, cooling-off periods and monitoring of post-public employment.",
+      "limitations": "The existence of rules does not establish their effectiveness in every case; national systems differ."
+    },
+    {
+      "id": "dalbo-capture-review",
+      "title": "Regulatory Capture: A Review",
+      "author": "Ernesto Dal Bó",
+      "year": 2006,
+      "publication": "Oxford Review of Economic Policy, 22(2), 203–225",
+      "type": "Peer-reviewed academic literature review",
+      "url": "https://doi.org/10.1093/oxrep/grj013",
+      "contribution": "Reviews economic and political research on regulatory capture, informational lobbying, revolving doors and influence over regulatory decisions.",
+      "limitations": "The article reviews a broad literature, with particular emphasis on utility regulation. Its mechanisms should not be assumed to apply equally in every sector."
+    },
+    {
+      "id": "cultural-capture-review",
+      "title": "Cultural Capture Among Regulators: A Systematic Review",
+      "author": "Authors as listed in the journal publication",
+      "year": 2025,
+      "publication": "Regulation & Governance, 20(3), 1258–1275",
+      "type": "Peer-reviewed systematic review",
+      "url": "https://doi.org/10.1111/rego.70040",
+      "contribution": "Synthesises 39 studies on cultural capture and identifies mechanisms involving closeness, homogeneity, avoidance, identities and networks.",
+      "limitations": "The literature remains developing. Shared culture and professional interaction should not automatically be treated as evidence of improper influence."
+    }
+  ],
+  "methodology": [
+    "Distinguish lobbying, corruption, regulatory capture and legitimate consultation.",
+    "Use official institutional records, comparative governance research and peer-reviewed academic literature.",
+    "Separate evidence of access from evidence of influence and evidence of influence from proof of control.",
+    "Examine the sequence of events between lobbying activity and policy decisions.",
+    "Consider alternative explanations for policy outcomes, including public evidence and technical constraints.",
+    "Investigate conflicts of interest through documented relationships, disclosures and applicable rules.",
+    "Do not infer secret coordination from similar institutional decisions or shared interests alone.",
+    "Record jurisdiction, time period, source limitations and unresolved questions.",
+    "Treat claims about ownership concentration and political influence as research questions until supported by specific evidence."
+  ],
+  "reviewStatus": "Initial editorial research; independent review pending"
+}

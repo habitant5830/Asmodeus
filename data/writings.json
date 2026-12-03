@@ -1,0 +1,150 @@
+{
+  "title": "Asmodeus Writings",
+  "categories": {
+    "satanism": "Satanism",
+    "philosophy": "Philosophy",
+    "pleasure": "Pleasure",
+    "guides": "Guides",
+    "culture": "Culture & Criticism"
+  },
+  "articles": [
+    {
+      "title": "LaVeyan Satanism: An Introduction",
+      "url": "/articles/satanism.html",
+      "category": "satanism",
+      "categoryLabel": "Satanism",
+      "summary": "An introduction to Anton LaVey, LaVeyan Satanism, its principles, symbolism and ritual philosophy.",
+      "tags": [
+        "Anton LaVey",
+        "LaVeyan Satanism",
+        "Philosophy",
+        "Ritual"
+      ]
+    },
+    {
+      "title": "The Black Mass: History, Meaning and LaVeyan Context",
+      "url": "/articles/black-mass.html",
+      "category": "satanism",
+      "categoryLabel": "Satanism",
+      "summary": "Explore the history, legends, symbolism and modern interpretations of the Black Mass.",
+      "tags": [
+        "Black Mass",
+        "History",
+        "Ritual",
+        "Anton LaVey"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/deep-sleep.html",
+      "category": "philosophy",
+      "categoryLabel": "Philosophy",
+      "summary": "An exploration of sleep as biological restoration, psychological withdrawal, and temporary release from the demands of waking life.",
+      "tags": [
+        "Philosophy"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/alcohol.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "The appeal of chemical escape, altered consciousness, and the complicated relationship between pleasure and dependence.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/comfort-food.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "How familiar flavours, sensory satisfaction, and nostalgia offer temporary comfort in an uncertain world.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/fiction.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "How fictional worlds amplify emotions, fulfil desires, and offer experiences beyond the boundaries of ordinary life.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/loud-music.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "How music, volume, and private listening spaces shape emotion, attention, and the experience of everyday life.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/obsessive-building.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "The satisfaction of constructing, repairing, and refining things through focused attention and creative control.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/sex-and-masturbation.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "An exploration of sexual pleasure, bodily autonomy, intimacy, and the freedom to pursue personal gratification.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/solitude.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "An exploration of nighttime solitude, introspection, sensory awareness, and the freedom of temporarily withdrawing from social demands.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/temperature.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "How temperature, physical sensation, and thermal contrast can interrupt routine and alter the experience of the present moment.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures/video-games.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "How virtual worlds provide structured challenges, measurable progress, personal agency, and opportunities for shared experience.",
+      "tags": [
+        "Pleasure"
+      ]
+    },
+    {
+      "title": "Asmodeus",
+      "url": "/articles/pleasures.html",
+      "category": "pleasure",
+      "categoryLabel": "Pleasure",
+      "summary": "An exploration of common sources of pleasure and human enjoyment.",
+      "tags": [
+        "Pleasure",
+        "Human experience",
+        "Enjoyment"
+      ]
+    }
+  ]
+}

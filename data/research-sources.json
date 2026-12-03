@@ -1,0 +1,64 @@
+{
+  "consciousness": [
+    {
+      "id": "seth-bayne-2022",
+      "number": 1,
+      "authors": "Anil K. Seth and Tim Bayne",
+      "year": 2022,
+      "title": "Theories of consciousness",
+      "publication": "Nature Reviews Neuroscience, 23, 439–452",
+      "type": "Peer-reviewed review",
+      "url": "https://doi.org/10.1038/s41583-022-00587-4",
+      "supports": "An overview and comparison of major scientific theories of consciousness.",
+      "limitations": "A review synthesises existing research; it does not establish that one theory is definitively correct."
+    },
+    {
+      "id": "sep-neuroscience",
+      "number": 2,
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": null,
+      "title": "The Neuroscience of Consciousness",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "Academic reference work",
+      "url": "https://plato.stanford.edu/entries/consciousness-neuroscience/",
+      "supports": "Conceptual and philosophical analysis of neuroscientific approaches to consciousness.",
+      "limitations": "An academic philosophical reference, not a primary experimental study."
+    },
+    {
+      "id": "storm-2024",
+      "number": 3,
+      "authors": "John F. Storm and colleagues",
+      "year": 2024,
+      "title": "An integrative, multiscale view on neural theories of consciousness",
+      "publication": "Neuron, 112(10), 1531–1552",
+      "type": "Peer-reviewed research perspective",
+      "url": "https://doi.org/10.1016/j.neuron.2024.02.004",
+      "supports": "Comparison and integration of neural theories and the challenges of testing them.",
+      "limitations": "A theoretical synthesis and research perspective, not a final resolution of the competing theories."
+    },
+    {
+      "id": "dehaene-changeux-2011",
+      "number": 4,
+      "authors": "Stanislas Dehaene and Jean-Pierre Changeux",
+      "year": 2011,
+      "title": "Experimental and theoretical approaches to conscious processing",
+      "publication": "Neuron, 70(2), 200–227",
+      "type": "Peer-reviewed review",
+      "url": "https://doi.org/10.1016/j.neuron.2011.03.018",
+      "supports": "Experimental approaches to conscious processing and the global neuronal workspace framework.",
+      "limitations": "Focuses substantially on a particular theoretical framework and its experimental interpretation."
+    },
+    {
+      "id": "sep-consciousness",
+      "number": 5,
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": null,
+      "title": "Consciousness",
+      "publication": "Stanford Encyclopedia of Philosophy",
+      "type": "Academic reference work",
+      "url": "https://plato.stanford.edu/entries/consciousness/",
+      "supports": "Philosophical distinctions, conceptual problems and competing approaches to consciousness.",
+      "limitations": "A philosophical reference entry; it should be supplemented with primary scientific research when evaluating empirical claims."
+    }
+  ]
+}

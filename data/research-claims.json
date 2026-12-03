@@ -1,0 +1,58 @@
+{
+  "consciousness": [
+    {
+      "id": "brain-consciousness",
+      "claim": "Conscious states are systematically associated with processes in the nervous system.",
+      "status": "Well-supported finding",
+      "assessment": "Converging evidence",
+      "explanation": "Neuroscience, clinical observations, brain imaging and experimental interventions demonstrate systematic relationships between neural activity and conscious states.",
+      "limitation": "Identifying neural correlates does not by itself provide a complete explanation of subjective experience.",
+      "sources": ["seth-bayne-2022", "sep-neuroscience", "storm-2024"]
+    },
+    {
+      "id": "unconscious-processing",
+      "claim": "Information can influence behaviour without becoming consciously accessible.",
+      "status": "Well-supported finding",
+      "assessment": "Experimental evidence",
+      "explanation": "Research on unconscious processing demonstrates that stimuli can influence responses and behaviour even when participants cannot reliably report conscious perception.",
+      "limitation": "The interpretation depends on experimental design and how conscious awareness is measured.",
+      "sources": ["dehaene-changeux-2011", "sep-neuroscience"]
+    },
+    {
+      "id": "global-workspace",
+      "claim": "Global availability of information across interacting brain systems is important for conscious access.",
+      "status": "Active theoretical debate",
+      "assessment": "Theory with empirical predictions",
+      "explanation": "Global Neuronal Workspace Theory proposes that information becomes consciously accessible through widespread availability across specialised neural systems.",
+      "limitation": "The precise neural mechanisms and the theory's relationship to phenomenal experience remain disputed.",
+      "sources": ["dehaene-changeux-2011", "seth-bayne-2022", "storm-2024"]
+    },
+    {
+      "id": "integrated-information",
+      "claim": "Integrated information may help explain aspects of consciousness.",
+      "status": "Active theoretical debate",
+      "assessment": "Contested theoretical proposal",
+      "explanation": "Integrated Information Theory attempts to relate consciousness to the intrinsic causal and informational structure of physical systems.",
+      "limitation": "Its assumptions, mathematical formulations and empirical implications remain controversial. It should not be presented as an established explanation.",
+      "sources": ["seth-bayne-2022", "storm-2024"]
+    },
+    {
+      "id": "hard-problem",
+      "claim": "A complete explanation of the functional mechanisms of cognition may not, by itself, resolve why subjective experience exists.",
+      "status": "Philosophical disagreement",
+      "assessment": "Unresolved explanatory problem",
+      "explanation": "The hard problem identifies a distinction between explaining cognitive functions and explaining the subjective character of experience.",
+      "limitation": "Whether this represents a genuinely separate explanatory problem or reflects limitations in current concepts and theories is disputed.",
+      "sources": ["sep-consciousness", "sep-neuroscience"]
+    },
+    {
+      "id": "machine-consciousness",
+      "claim": "Whether artificial systems can have subjective experience remains unresolved.",
+      "status": "Open question",
+      "assessment": "No established general test",
+      "explanation": "There is no universally accepted scientific test that can conclusively establish subjective experience in an artificial system.",
+      "limitation": "The absence of an accepted test does not establish that artificial consciousness is either possible or impossible.",
+      "sources": ["seth-bayne-2022", "sep-consciousness"]
+    }
+  ]
+}

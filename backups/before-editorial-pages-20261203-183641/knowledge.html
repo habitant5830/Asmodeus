@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore an interconnected library of knowledge, science, philosophy, consciousness and the natural world." />
+  <title>Knowledge Library — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css" />
+  <link rel="icon" href="/images/favicon.png" />
+
+  <link rel="stylesheet" href="/styles/identity.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="knowledge-page">
+    <section class="knowledge-intro">
+      <p class="knowledge-eyebrow">ASMODEUS / EXPLORATION</p>
+      <h1>Knowledge Library</h1>
+      <p class="knowledge-lead">
+        An interconnected exploration of existence, the natural world,
+        consciousness, humanity and the ideas through which we understand them.
+      </p>
+      <p class="knowledge-note">
+        No popularity rankings. No trending topics. Just subjects worth exploring.
+      </p>
+    </section>
+
+    <section class="knowledge-explorer" aria-label="Explore subjects">
+      <div class="knowledge-controls">
+        <label class="knowledge-search-label" for="knowledge-search">
+          Search the library
+        </label>
+        <input
+          id="knowledge-search"
+          type="search"
+          placeholder="Search subjects, concepts and descriptions..."
+          autocomplete="off"
+        />
+        <label class="knowledge-search-label" for="knowledge-filter">
+          Filter by domain
+        </label>
+        <select id="knowledge-filter">
+          <option value="all">All domains</option>
+        </select>
+      </div>
+
+      <p id="knowledge-count" class="knowledge-count" aria-live="polite"></p>
+      <div id="knowledge-domains" class="knowledge-domains"></div>
+      <p id="knowledge-empty" class="knowledge-empty" hidden>
+        No subjects match your search. Try another term or domain.
+      </p>
+    </section>
+
+    <section class="knowledge-detail-section" id="subject-detail">
+      <p class="knowledge-eyebrow">SUBJECT EXPLORATION</p>
+      <div id="knowledge-detail" aria-live="polite">
+        <h2>Begin anywhere.</h2>
+        <p>Select a subject above to explore its ideas and connections.</p>
+      </div>
+    </section>
+
+    <section class="knowledge-principles">
+      <h2>How this library approaches knowledge</h2>
+      <div class="knowledge-principle-grid">
+        <article>
+          <h3>Evidence matters</h3>
+          <p>Claims should be examined through evidence, reasoning and reliable sources.</p>
+        </article>
+        <article>
+          <h3>Uncertainty is real</h3>
+          <p>Established findings, open questions, interpretations and speculation should not be confused.</p>
+        </article>
+        <article>
+          <h3>Ideas connect</h3>
+          <p>Understanding one subject often requires exploring several others.</p>
+        </article>
+        <article>
+          <h3>Conclusions remain open</h3>
+          <p>Arguments can be challenged, evidence can change and explanations can improve.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+  <script src="/scripts/bgm.js"></script>
+  <script src="/js/html.js"></script>
+  <script src="/js/knowledge.js"></script>
+
+  <script src="/js/identity.js" defer></script>
+</body>
+</html>

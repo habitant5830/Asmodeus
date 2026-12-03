@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search concepts, research, claims, sources and perspectives across Asmodeus." />
+  <title>Research Search — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css" />
+  <link rel="icon" href="/images/favicon.ico" />
+
+  <link rel="stylesheet" href="/styles/identity.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <main class="global-search-page">
+    <header class="global-search-intro">
+      <p class="research-status">EXPLORE THE KNOWLEDGE COLLECTION</p>
+      <h1>Research Search</h1>
+      <p>
+        Search across concepts, research articles, scientific claims,
+        philosophical perspectives, references and guided reading paths.
+      </p>
+    </header>
+
+    <section aria-label="Search the research collection">
+      <div class="global-search-controls">
+        <input
+          id="global-search-input"
+          type="search"
+          placeholder="Search ideas, subjects, arguments or sources..."
+          aria-label="Search the entire research collection"
+          autocomplete="off"
+        />
+        <select id="global-search-filter" aria-label="Filter search results">
+          <option value="all">All categories</option>
+          <option value="concept">Concepts</option>
+          <option value="article">Research articles</option>
+          <option value="claim">Claims and evidence</option>
+          <option value="perspective">Perspectives</option>
+          <option value="source">Sources</option>
+          <option value="path">Reading paths</option>
+        </select>
+      </div>
+
+      <p id="global-search-count" aria-live="polite">
+        Loading research collection...
+      </p>
+
+      <div id="global-search-results" aria-live="polite">
+        Preparing the research index...
+      </div>
+    </section>
+
+    <section class="global-search-note">
+      <h2>About search</h2>
+      <p>
+        Search results are drawn from the structured research records
+        currently published by Asmodeus. Relevance is based on matching
+        text, not popularity, engagement or external ranking.
+      </p>
+    </section>
+  </main>
+
+  <div id="footer"></div>
+
+  <script src="/js/html.js"></script>
+  <script src="/js/global-search.js"></script>
+
+  <script src="/js/identity.js" defer></script>
+</body>
+</html>

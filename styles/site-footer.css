@@ -1,0 +1,95 @@
+.asmodeus-footer {
+  margin-top: 6rem;
+  padding: 3.2rem max(5%, calc((100% - 1100px) / 2)) 1.5rem;
+  background: #101010;
+  border-top: 1px solid var(--identity-border, #292523);
+  color: var(--identity-text, #d6d2ce);
+}
+
+.asmodeus-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.asmodeus-footer-brand { max-width: 390px; }
+
+.asmodeus-footer-brand h2 {
+  margin: 0 0 .8rem;
+  color: var(--identity-accent, #a64b4b);
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: normal;
+  letter-spacing: .04em;
+}
+
+.asmodeus-footer-brand p {
+  color: var(--identity-muted, #89837e);
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.asmodeus-footer-column h3 {
+  margin: 0 0 1rem;
+  color: var(--identity-text, #d6d2ce);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.asmodeus-footer-column ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.asmodeus-footer-column li { margin: .65rem 0; }
+
+.asmodeus-footer a {
+  color: var(--identity-muted, #89837e);
+  font-size: .9rem;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.asmodeus-footer a:hover {
+  color: var(--identity-accent-hover, #cf7770);
+}
+
+.asmodeus-footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 2.5rem auto 0;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--identity-border, #292523);
+  color: var(--identity-muted, #89837e);
+  font-size: .78rem;
+  line-height: 1.7;
+}
+
+.asmodeus-footer-bottom p { margin: 0; }
+
+.asmodeus-footer-disclaimer {
+  max-width: 600px;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .asmodeus-footer { padding: 2.5rem 6% 1.5rem; }
+
+  .asmodeus-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 1.2rem;
+  }
+
+  .asmodeus-footer-brand { grid-column: 1 / -1; }
+
+  .asmodeus-footer-bottom { flex-direction: column; }
+
+  .asmodeus-footer-disclaimer { text-align: left; }
+}

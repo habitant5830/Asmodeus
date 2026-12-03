@@ -1,29 +1,95 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Asmodeus</title>
-    <link rel="stylesheet" href="/styles/style.css" />
-    <link rel="icon" href="/images/favicon.png" />
-  </head>
-  <body>
-    <div id="header"></div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="How Asmodeus handles website data and privacy." />
+  <title>Privacy — Asmodeus</title>
+  <link rel="stylesheet" href="/styles/style.css" />
+  <link rel="stylesheet" href="/styles/identity.css" />
+  
 
-    <main>
-      <p>
-        This is a static HTML, CSS, and JavaScript website. It does not use
-        analytics, advertisements, or tracking technologies.
-      </p>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+</head>
+<body>
+  <div id="header"></div>
 
-      <p>
-        The hosting provider may collect basic technical data, such as IP
-        addresses and browser information, for security and operational
-        purposes. Refer to its privacy policy for details.
-      </p>
-    </main>
+  <main class="privacy-page">
+    <p class="about-eyebrow">A straightforward explanation</p>
+    <h1>Privacy</h1>
 
-    <div id="footer"></div>
-    <script src="/js/html.js"></script>
-  </body>
+    <p>
+      Asmodeus is a static website. It is built with HTML, CSS and JavaScript,
+      with JSON files used to provide research and other site content.
+    </p>
+
+    <h2>What the website collects</h2>
+    <p>
+      The website does not provide user accounts, registration, comments or
+      visitor-submission forms. Its current application code does not include
+      advertising or analytics trackers.
+    </p>
+    <p>
+      The website does not ask visitors to provide personal information.
+      Its JavaScript retrieves public content files from the website itself.
+    </p>
+
+    <h2>What is stored in your browser</h2>
+    <p>
+      The crimson and electric-blue theme selector remembers your chosen
+      appearance using browser local storage under the key
+      <code>asmodeus-theme</code>. This preference stays in your browser and
+      is not sent to Asmodeus by the theme selector.
+    </p>
+    <p>
+      The website code does not need an account or a first-party cookie
+      to remember this preference. You can remove it by clearing the
+      website's stored browser data.
+    </p>
+
+    <h2>Hosting and technical information</h2>
+    <p>
+      Asmodeus is deployed using Cloudflare Pages. Cloudflare Pages projects
+      can be served through a <code>pages.dev</code> address.
+    </p>
+    <p>
+      When a visitor requests a website, the hosting provider may process
+      technical information such as IP address, requested page, request time,
+      browser details and security-related information. This processing is
+      part of delivering and protecting the hosting service.
+    </p>
+    <p>
+      Cloudflare determines its own processing practices and applicable
+      retention periods. Asmodeus does not claim to control or independently
+      know all hosting logs or their retention.
+    </p>
+
+    <h2>External websites</h2>
+    <p>
+      Links to external websites are governed by those websites' own privacy
+      policies. Asmodeus does not control their data practices.
+    </p>
+
+    <h2>Hosting provider privacy information</h2>
+    <p>
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">
+        Cloudflare Privacy Policy
+      </a>
+    </p>
+    <p>
+      <a href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener noreferrer">
+        Cloudflare Pages documentation
+      </a>
+    </p>
+
+    <p class="privacy-updated">
+      Last updated: December 3, 2026.
+    </p>
+  </main>
+
+  <div id="footer"></div>
+  <script src="/js/html.js"></script>
+  <script src="/js/identity.js" defer></script>
+  <script src="/js/atmosphere.js" defer></script>
+</body>
 </html>

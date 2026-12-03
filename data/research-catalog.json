@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "id": "consciousness",
+      "title": "Consciousness",
+      "subtitle": "Subjective experience, neuroscience and awareness",
+      "description": "An interdisciplinary examination of consciousness, scientific theories, philosophical arguments and unresolved questions.",
+      "url": "/research/consciousness.html",
+      "status": "Developing",
+      "category": "Research",
+      "domains": [
+        "Neuroscience",
+        "Philosophy",
+        "Cognitive Science"
+      ],
+      "topics": [
+        "Subjective experience",
+        "Neural correlates",
+        "Global Neuronal Workspace Theory",
+        "Integrated Information Theory",
+        "Physicalism",
+        "The hard problem"
+      ],
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "review": {
+        "status": "Editorial review pending",
+        "type": "Not peer-reviewed"
+      }
+    },
+    {
+      "id": "matrix-room",
+      "title": "The Matrix Room",
+      "subtitle": "Power, perception, influence and control",
+      "description": "An evidence-led investigation into surveillance, propaganda, institutional power, economic dependency, algorithmic governance, social conditioning and autonomy.",
+      "url": "/research/matrix-room.html",
+      "status": "Developing",
+      "category": "Critical Investigation",
+      "domains": [
+        "Politics and Institutions",
+        "Technology",
+        "Economics",
+        "Media and Information",
+        "Philosophy"
+      ],
+      "topics": [
+        "Propaganda",
+        "Surveillance",
+        "Attention economy",
+        "Institutional power",
+        "Regulatory capture",
+        "Economic dependency",
+        "Algorithmic governance",
+        "Social conditioning",
+        "Privacy",
+        "Autonomy"
+      ],
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "review": {
+        "status": "Editorial review pending",
+        "type": "Not peer-reviewed"
+      }
+    }
+  ]
+}
